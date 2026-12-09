@@ -4,95 +4,146 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
 <title>Мониторинг права Аргентины</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f7f5;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--bd:#dcdcd6;--hi:#b3261e;--mid:#a86a00;--lo:#2e7d32;--man:#6b6b66;--acc:#2456a6;--accbg:#e6eefb}
-@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ececea;--mut:#9a9a94;--card:#1f1f1d;--bd:#34342f;--hi:#ff8a80;--mid:#ffc266;--lo:#81c784;--man:#9a9a94;--acc:#8ab4f8;--accbg:#22314d}}
+:root{--bg:#F4F6F5;--paper:#fff;--ink:#22252A;--mut:#677079;--line:#DADFDD;--acc:#6A1B3C;--wine:#4A1530;--high:#B3263E;--med:#C98A1B;--low:#3E8E6A;--man:#6F7C89;--focus:#1D5C8C;--accsoft:#F3E7ED}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
-h1{font-size:20px;margin:14px 0 2px}
-.sub{color:var(--mut);font-size:13px}
-.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--bd);padding:8px 0;margin-top:8px;max-height:85vh;overflow:auto}
-.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
-.lbl{font-size:12px;color:var(--mut);min-width:78px}
-.chip,.tab,.pre{border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer}
-.chip.on,.tab.on,.pre.on{background:var(--accbg);border-color:var(--acc);color:var(--acc);font-weight:600}
-.chip .n{color:var(--mut);font-weight:400;margin-left:4px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15.5px/1.55 Figtree,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+button,input,select{font:inherit;color:inherit}
+a{color:#1D5C8C;word-break:break-word}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+/* шапка */
+.hero{background:var(--wine);color:#F4F6F5;padding:38px 0 32px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-60px;top:-40px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#7C2A4F,transparent 65%);opacity:.7;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero h1{font:700 clamp(28px,4.6vw,46px)/1.05 "Bricolage Grotesque",Figtree,sans-serif;margin:0;letter-spacing:-.025em;max-width:15em}
+.hero .sub{margin:8px 0 0;color:#E4D2DA;max-width:42em}
+.kpis{display:flex;flex-wrap:wrap;margin-top:18px;background:rgba(255,255,255,.08);border-radius:14px;overflow:hidden;width:fit-content;max-width:100%}
+.kpi{cursor:pointer;border:0;background:none;text-align:left;padding:14px 22px;min-width:112px;color:#F4F6F5;border-right:1px solid rgba(255,255,255,.14);transition:background .15s}
+.kpi:hover{background:rgba(255,255,255,.1)}
+.kpi[aria-pressed=true]{background:rgba(255,255,255,.18)}
+.kpi b{display:block;font:700 34px/1 "Bricolage Grotesque",sans-serif}
+.kpi span{font-size:13px;color:#E4D2DA}
+.kpi.h b{color:#FF9AA9}.kpi.m b{color:#F7C766}.kpi.l b{color:#8EDDB5}
+.next{padding:14px 22px;max-width:380px;cursor:pointer;border:0;background:none;text-align:left;color:#F4F6F5}
+.next:hover{background:rgba(255,255,255,.1)}
+.next b{font:700 22px "Bricolage Grotesque",sans-serif}
+.next .s2{font-size:13px;color:#E4D2DA}
+
+/* раскладка */
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:30px;align-items:start;padding-top:26px;padding-bottom:70px}
+.filters{position:sticky;top:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 18px 6px;max-height:calc(100vh - 28px);overflow:auto}
+.fg{margin:0 0 15px}
+.fl{font-size:12.5px;font-weight:600;color:var(--acc);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip,.tab,.pre{cursor:pointer;border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:5px 12px;font-size:13px;transition:background .15s,border-color .15s}
+.chip .n{margin-left:6px;opacity:.65}
 .chip.zero{opacity:.45}
-.tab{border-radius:8px;padding:6px 14px}
-select,input{background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:5px 8px;font:inherit;font-size:13px}
-input[type=search]{flex:1;min-width:150px}
-.pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
-.pill{background:var(--accbg);color:var(--acc);border-radius:999px;padding:2px 4px 2px 10px;cursor:pointer;border:0;font:inherit;font-size:12px}
-.pill b{margin-left:5px;padding:0 5px}
-.reset{background:none;border:0;color:var(--acc);cursor:pointer;font:inherit;font-size:13px;text-decoration:underline}
-.ftoggle{display:none}
-@media(max-width:700px){.ftoggle{display:inline-block}.fbody{display:none}.filters.open .fbody{display:block}.lbl{min-width:100%}}
-.rep{margin:22px 0}
-.rep h2{font-size:15px;margin:0 0 4px;color:var(--mut);font-weight:600}
-.card{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--bd);border-radius:8px;padding:12px 14px;margin:10px 0}
-.card.high{border-left-color:var(--hi)}.card.medium{border-left-color:var(--mid)}.card.low{border-left-color:var(--lo)}.card.manual{border-left-color:var(--man);border-style:dashed;border-left-style:solid}
-.card h3{font-size:15px;margin:0 0 6px}
-.tag{font-size:12px;color:var(--mut);margin-bottom:6px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip[aria-pressed=true],.tab[aria-pressed=true],.pre[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+input[type=search],input[type=date],select{width:100%;padding:8px 11px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font-size:14px}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.ftoggle{display:none;margin-bottom:12px}
+.mainhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;min-height:30px}
+.pill{border:0;border-radius:99px;background:var(--accsoft);color:var(--acc);padding:3px 6px 3px 12px;font-size:13px;cursor:pointer}
+.pill b{margin-left:6px;padding:0 6px;font-weight:600}
+.reset{background:none;border:0;color:var(--acc);cursor:pointer;font-size:13px;text-decoration:underline}
+.count{color:var(--mut);font-size:13.5px;margin-left:auto}
+
+/* карточки */
+.rep{font:700 15px "Bricolage Grotesque",Figtree,sans-serif;color:var(--mut);margin:22px 0 12px}
+.rep:first-child{margin-top:0}
+.rep span{font:400 13px Figtree,sans-serif}
+.item{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 22px 16px 28px;margin:0 0 14px;overflow:hidden}
+.item::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:var(--c)}
+.sev-high{--c:var(--high)}.sev-medium{--c:var(--med)}.sev-low{--c:var(--low)}.sev-manual{--c:var(--man)}
+.sev{display:inline-block;margin-bottom:8px;font-size:13px;font-weight:600;color:var(--c)}
+.sev::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:7px}
+.item h3{font:700 19px/1.25 "Bricolage Grotesque",Figtree,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut);margin-bottom:10px}
+.meta span+span{padding-left:14px;border-left:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
 .cols.one{grid-template-columns:1fr}
-@media(max-width:700px){.cols{grid-template-columns:1fr}}
-.col h4{margin:8px 0 2px;font-size:12px;text-transform:uppercase;color:var(--mut);letter-spacing:.04em}
-.col p{margin:2px 0 6px}
-a{color:var(--acc);word-break:break-all}
+.col h4{margin:0 0 2px;font-size:12.5px;font-weight:600;color:var(--mut)}
+.col p{margin:0 0 6px}
+.more h4{margin:12px 0 2px;font-size:12.5px;font-weight:600;color:var(--acc)}
+.more p{margin:0}
 details{margin-top:8px}
-summary{cursor:pointer;color:var(--mut);font-size:13px}
-.empty{color:var(--mut);padding:24px 0}
-.month{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:20px 0 6px}
-.dl{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin:8px 0}
-.dl .when{min-width:96px}
-.dl .d{font-weight:700}
-.dl .left{font-size:12px;color:var(--mut)}
-.dl.soon{border-left:5px solid var(--hi)}
-.dl.near{border-left:5px solid var(--mid)}
-.dl .t{flex:1}
+summary{cursor:pointer;font-size:13.5px;color:var(--acc);font-weight:600}
+.srcs{font-size:13px;color:var(--mut);margin-top:10px}
+.srcs p{margin:2px 0}
+.empty{padding:28px 0;color:var(--mut)}
+.note{font-size:13px;color:var(--mut);margin-top:18px}
+
+/* сроки */
+.mhead{margin:20px 0 6px;font:700 15px "Bricolage Grotesque",sans-serif;color:var(--mut)}
+.mhead:first-child{margin-top:0}
+.dl{display:grid;grid-template-columns:120px 1fr;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
+.dl .d{font:700 20px "Bricolage Grotesque",sans-serif;color:var(--acc)}
+.dl .left{font-size:13px;color:var(--mut)}
+.dl.near{border-left:6px solid var(--med)}
+.dl.soon{border-left:6px solid var(--high)}
+.dl.soon .left{color:var(--high);font-weight:600}
+.dl .t .meta{margin:4px 0 0}
+
+@media(max-width:860px){
+ .layout{grid-template-columns:1fr;gap:0}
+ .filters{position:static;display:none;max-height:none;margin-bottom:14px}
+ .filters.open{display:block}
+ .ftoggle{display:inline-block}
+ .cols{grid-template-columns:1fr}
+ .dl{grid-template-columns:1fr;gap:2px}
+ .kpis{display:grid;grid-template-columns:repeat(2,1fr);width:100%}
+ .kpi{min-width:0;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.14)}
+ .next{grid-column:1/-1;max-width:none}
+ .count{margin-left:0;width:100%}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<h1>Мониторинг законодательства Аргентины (S.A.)</h1>
-<div class="sub">Провинция Сальта · акционеры: 95% нерезидент, 5% резидент · только факты, без юридических заключений</div>
+<header class="hero"><div class="wrap">
+ <h1>Что изменилось в праве Аргентины для вашей S.A.</h1>
+ <p class="sub">Еженедельный обзор: налоги, валюта, корпоративное право, труд. Провинция Сальта, акционеры: нерезидент 95%, резидент 5%. Только факты, без юридических заключений.</p>
+ <div class="kpis" id="kpis"></div>
+</div></header>
 
-<div class="filters" id="filters">
- <div class="row">
-  <button class="tab" data-view="feed">Лента</button>
-  <button class="tab" data-view="deadlines">Сроки</button>
-  <input id="q" type="search" placeholder="Поиск (рус / esp)">
-  <button class="chip ftoggle" id="ftoggle">Фильтры ▾</button>
- </div>
- <div class="fbody">
-  <div class="row" id="rImp"><span class="lbl">Важность</span></div>
-  <div class="row" id="rCat"><span class="lbl">Категория</span></div>
-  <div class="row" id="rLvl"><span class="lbl">Уровень</span></div>
-  <div class="row" id="rDate"><span class="lbl">Период</span>
-   <button class="pre" data-p="week">Эта неделя</button>
-   <button class="pre" data-p="4w">4 недели</button>
-   <button class="pre" data-p="3m">3 месяца</button>
-   <button class="pre" data-p="all">Всё</button>
-   <input type="date" id="from" aria-label="С"> <span class="sub">–</span> <input type="date" id="to" aria-label="По">
+<div class="wrap layout">
+ <aside class="filters" id="filters" aria-label="Фильтры">
+  <div class="fg"><div class="fl">Раздел</div><div class="chips"><button class="tab" data-view="feed">Лента</button><button class="tab" data-view="deadlines">Сроки</button></div></div>
+  <div class="fg"><div class="fl">Поиск</div><input id="q" type="search" placeholder="Название, акт, слово"></div>
+  <div class="fg"><div class="fl">Важность</div><div class="chips" id="cImp"></div></div>
+  <div class="fg"><div class="fl">Категория</div><div class="chips" id="cCat"></div></div>
+  <div class="fg"><div class="fl">Уровень</div><div class="chips" id="cLvl"></div></div>
+  <div class="fg"><div class="fl">Период</div>
+   <div class="chips" id="cPer"></div>
+   <div class="dates"><input type="date" id="from" aria-label="Период с"><input type="date" id="to" aria-label="Период по"></div>
   </div>
-  <div class="row"><span class="lbl">Какая дата</span>
-   <select id="df"><option value="published">Дата публикации акта</option><option value="effective">Дата вступления в силу</option><option value="deadline">Срок исполнения</option></select>
-   <span class="lbl" style="margin-left:10px">Язык</span>
-   <select id="lang"><option value="both">RU + ES</option><option value="ru">Только RU</option><option value="es">Solo ES</option></select>
-  </div>
- </div>
- <div class="row pills" id="pills"></div>
+  <div class="fg"><div class="fl">По какой дате</div>
+   <select id="df"><option value="published">Дата публикации акта</option><option value="effective">Дата вступления в силу</option><option value="deadline">Срок исполнения</option></select></div>
+  <div class="fg"><div class="fl">Язык</div>
+   <select id="lang"><option value="both">Русский и испанский</option><option value="ru">Только русский</option><option value="es">Solo español</option></select></div>
+ </aside>
+ <main>
+  <button class="chip ftoggle" id="ftoggle" aria-expanded="false">Фильтры</button>
+  <div class="mainhead" id="pills"></div>
+  <div id="out"><div class="empty">Загрузка…</div></div>
+ </main>
 </div>
 
-<main id="out"><div class="empty">Загрузка…</div></main>
-</div>
 <script>
 const CATS={tax:'Налоги',fx:'Валюта',corporate:'Корпоративное право',labor:'Труд',compliance:'Комплаенс',other:'Прочее'};
 const LVLS={federal:'Федеральный',provincial:'Провинциальный'};
-const IMPS={high:'🔴 Высокая',medium:'🟡 Средняя',low:'🟢 Низкая',manual:'⚠ Ручная проверка'};
+const IMPS={high:'Высокая',medium:'Средняя',low:'Низкая',manual:'Ручная проверка'};
 const IORD=['high','medium','low','manual'];
+const PRESETS={all:'Всё',week:'Неделя','4w':'4 недели','3m':'3 месяца'};
+const PRESET_DAYS={week:7,'4w':28,'3m':92};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const link=u=>/^https?:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`:esc(u);
@@ -100,12 +151,12 @@ const fmt=d=>d?d.split('-').reverse().join('.'):'';
 const TODAY=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
 const addDays=(iso,n)=>{const d=new Date(iso+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
 const daysTo=iso=>Math.round((new Date(iso+'T00:00:00Z')-new Date(TODAY+'T00:00:00Z'))/864e5);
-const PRESET_DAYS={week:7,'4w':28,'3m':92};
+const plural=(n,a,b,c)=>{n=Math.abs(n)%100;const m=n%10;return n>10&&n<20?c:m>1&&m<5?b:m===1?a:c};
 
 let REPORTS=[],ITEMS=[],DEADLINES=[];
 const S={view:'feed',lang:'both',q:'',imp:new Set(),cat:new Set(),lvl:new Set(),p:'all',from:'',to:'',df:'published'};
 
-/* ---------- URL state ---------- */
+/* ---------- адрес страницы ---------- */
 function toHash(){
   const u=new URLSearchParams();
   if(S.view!=='feed')u.set('v',S.view);
@@ -128,14 +179,14 @@ function fromHash(){
   S.p=u.get('p')||'all';S.from=u.get('from')||'';S.to=u.get('to')||'';S.df=u.get('df')||'published';
 }
 
-/* ---------- data ---------- */
+/* ---------- данные ---------- */
 async function load(){
   try{
     const idx=await (await fetch('reports/index.json',{cache:'no-store'})).json();
     REPORTS=(await Promise.all(idx.reports.map(async f=>{
       try{return await (await fetch('reports/'+f,{cache:'no-store'})).json()}catch(e){return null}
     }))).filter(Boolean).sort((a,b)=>(b.period?.end||'').localeCompare(a.period?.end||''));
-  }catch(e){$('#out').innerHTML='<div class="empty">Не удалось загрузить reports/index.json</div>';return}
+  }catch(e){$('#out').innerHTML='<div class="empty">Не удалось загрузить список отчётов (reports/index.json). Обновите страницу позже.</div>';return}
   const seen=new Set();
   for(const r of REPORTS){
     for(const [key,kind] of [['findings','finding'],['updates','update'],['manual_check','manual']]){
@@ -154,7 +205,6 @@ function addDl(date,title,src,seen){
   DEADLINES.push({date,title,category:src.category||'other',level_code:src.level_code||'',url:src.source_url||''});
 }
 const itemDate=f=>S.df==='effective'?(f.effective_iso||null):S.df==='deadline'?(f.deadline_iso||null):(f.published_iso||f._r.period?.end||null);
-
 function dateBounds(){
   let from=S.from,to=S.to;
   if(S.p&&S.p!=='all'&&S.p!=='custom'){from=addDays(TODAY,-PRESET_DAYS[S.p]);to=''}
@@ -170,86 +220,99 @@ function matches(f,ex){
   return true;
 }
 
-/* ---------- controls ---------- */
+/* ---------- панель фильтров ---------- */
 function chipRow(id,map,set,key){
-  const row=$(id);row.querySelectorAll('.chip').forEach(e=>e.remove());
+  const row=$(id);row.innerHTML='';
   for(const [k,label] of Object.entries(map)){
     const n=ITEMS.filter(f=>matches(f,key)&&(key==='imp'?f._imp===k:key==='cat'?(f.category||'other')===k:(f.level_code||'')===k)).length;
     const b=document.createElement('button');
-    b.className='chip'+(set.has(k)?' on':'')+(n===0&&!set.has(k)?' zero':'');
+    b.className='chip'+(n===0&&!set.has(k)?' zero':'');
+    b.setAttribute('aria-pressed',set.has(k));
     b.innerHTML=`${esc(label)}<span class="n">${n}</span>`;
     b.onclick=()=>{set.has(k)?set.delete(k):set.add(k);render()};
     row.appendChild(b);
   }
 }
+function presetRow(){
+  const row=$('#cPer');row.innerHTML='';
+  for(const [k,label] of Object.entries(PRESETS)){
+    const b=document.createElement('button');b.className='pre';b.textContent=label;b.setAttribute('aria-pressed',S.p===k);
+    b.onclick=()=>{S.p=k;S.from='';S.to='';syncControls();render()};row.appendChild(b);
+  }
+}
 function syncControls(){
-  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.view===S.view));
-  document.querySelectorAll('.pre').forEach(b=>b.classList.toggle('on',b.dataset.p===S.p));
   $('#from').value=S.from;$('#to').value=S.to;$('#df').value=S.df;$('#lang').value=S.lang;$('#q').value=S.q;
 }
-function pills(){
+function pills(shown){
   const P=[];
-  const add=(t,fn)=>P.push([t,fn]);
-  S.imp.forEach(k=>add(IMPS[k],()=>S.imp.delete(k)));
-  S.cat.forEach(k=>add(CATS[k],()=>S.cat.delete(k)));
-  S.lvl.forEach(k=>add(LVLS[k],()=>S.lvl.delete(k)));
-  if(S.p!=='all'&&S.p!=='custom')add({week:'Эта неделя','4w':'4 недели','3m':'3 месяца'}[S.p],()=>{S.p='all'});
-  if(S.from||S.to)add(`${S.from?fmt(S.from):'…'} – ${S.to?fmt(S.to):'…'}`,()=>{S.from='';S.to='';S.p='all'});
-  if(S.q)add('«'+S.q+'»',()=>{S.q=''});
+  S.imp.forEach(k=>P.push([IMPS[k],()=>S.imp.delete(k)]));
+  S.cat.forEach(k=>P.push([CATS[k],()=>S.cat.delete(k)]));
+  S.lvl.forEach(k=>P.push([LVLS[k],()=>S.lvl.delete(k)]));
+  if(S.p!=='all'&&S.p!=='custom')P.push([PRESETS[S.p],()=>{S.p='all'}]);
+  if(S.from||S.to)P.push([`${S.from?fmt(S.from):'…'} – ${S.to?fmt(S.to):'…'}`,()=>{S.from='';S.to='';S.p='all'}]);
+  if(S.q)P.push(['«'+S.q+'»',()=>{S.q=''}]);
   const el=$('#pills');el.innerHTML='';
-  P.forEach(([t,fn])=>{const b=document.createElement('button');b.className='pill';b.innerHTML=esc(t)+'<b>×</b>';b.onclick=()=>{fn();syncControls();render()};el.appendChild(b)});
+  P.forEach(([t,fn])=>{const b=document.createElement('button');b.className='pill';b.innerHTML=esc(t)+'<b aria-label="Убрать">×</b>';b.onclick=()=>{fn();syncControls();render()};el.appendChild(b)});
   if(P.length){const r=document.createElement('button');r.className='reset';r.textContent='Сбросить всё';
     r.onclick=()=>{S.imp.clear();S.cat.clear();S.lvl.clear();S.q='';S.p='all';S.from='';S.to='';syncControls();render()};el.appendChild(r)}
-  const c=document.createElement('span');c.className='sub';c.id='count';el.appendChild(c);
+  const c=document.createElement('span');c.className='count';c.textContent=shown;el.appendChild(c);
 }
 
-/* ---------- rendering ---------- */
+/* ---------- шапка ---------- */
+function kpis(){
+  const c=k=>ITEMS.filter(f=>matches(f,'imp')&&f._imp===k).length;
+  const nx=DEADLINES.find(x=>x.date>=TODAY);
+  const mk=(cls,k,lab)=>`<button class="kpi ${cls}" data-k="${k}" aria-pressed="${S.imp.has(k)}"><b>${c(k)}</b><span>${lab}</span></button>`;
+  const n=nx?daysTo(nx.date):0;
+  $('#kpis').innerHTML=mk('h','high','высокая важность')+mk('m','medium','средняя')+mk('l','low','низкая')+mk('x','manual','ручная проверка')
+    +(nx?`<button class="next" id="nextdl"><span class="s2">Ближайший срок</span><br><b>${fmt(nx.date)}</b> <span class="s2">${n===0?'сегодня':'через '+n+' '+plural(n,'день','дня','дней')}</span><br><span class="s2">${esc(nx.title)}</span></button>`:'');
+  document.querySelectorAll('.kpi').forEach(b=>b.onclick=()=>{const k=b.dataset.k;S.imp.has(k)?S.imp.delete(k):S.imp.add(k);S.view='feed';render()});
+  const nd=$('#nextdl');if(nd)nd.onclick=()=>{S.view='deadlines';render();window.scrollTo({top:0,behavior:'smooth'})};
+}
+
+/* ---------- карточки ---------- */
 function card(f){
   const ru=S.lang!=='es',es=S.lang!=='ru';
-  const tags=[IMPS[f._imp],CATS[f.category||'other'],f.level||LVLS[f.level_code]].filter(Boolean).map(esc).join(' · ');
-  const dates=[f.published_iso&&'публикация '+fmt(f.published_iso),f.effective_iso&&'в силу '+fmt(f.effective_iso),f.deadline_iso&&'срок '+fmt(f.deadline_iso)].filter(Boolean).join(' · ');
-  const colRu=`<div class="col"><h4>🇷🇺 Русский</h4>
+  const meta=[CATS[f.category||'other'],f.level||LVLS[f.level_code],f.published_iso&&'опубликовано '+fmt(f.published_iso),f.effective_iso&&'в силу '+fmt(f.effective_iso),f.deadline_iso&&'срок '+fmt(f.deadline_iso)].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('');
+  const colRu=`<div class="col"><h4>Русский</h4>
     ${f.act_ru?`<p><b>Акт:</b> ${esc(f.act_ru)}</p>`:''}
-    ${f.published?`<p><b>Опубликован:</b> ${esc(f.published)}</p>`:''}
-    ${f.effective?`<p><b>Вступление в силу:</b> ${esc(f.effective)}</p>`:''}
     ${f.status_ru?`<p><b>Статус:</b> ${esc(f.status_ru)}</p>`:''}
-    ${f.summary_ru?`<p>${esc(f.summary_ru)}</p>`:''}
-    <details><summary>Подробнее</summary>
-     ${f.details_ru?`<h4>Разбор</h4><p>${esc(f.details_ru)}</p>`:''}
-     ${f.affects_ru?`<h4>На кого влияет</h4><p>${esc(f.affects_ru)}</p>`:''}
-     ${f.penalties_ru?`<h4>Ответственность и штрафы</h4><p>${esc(f.penalties_ru)}</p>`:''}
-     ${f.actions_ru?`<h4>Общие практические действия</h4><p>${esc(f.actions_ru)}</p>`:''}
-    </details></div>`;
-  const colEs=`<div class="col"><h4>🇪🇸 Español</h4>
+    ${f.summary_ru?`<p>${esc(f.summary_ru)}</p>`:''}</div>`;
+  const colEs=`<div class="col"><h4>Español</h4>
     ${f.act_es?`<p><b>Acto:</b> ${esc(f.act_es)}</p>`:''}
-    ${f.title_es?`<p>${esc(f.title_es)}</p>`:''}
+    ${f.title_es&&S.lang!=='es'?`<p>${esc(f.title_es)}</p>`:''}
     ${f.summary_es?`<p>${esc(f.summary_es)}</p>`:''}
     ${f.quote_es?`<p><i>«${esc(f.quote_es)}»</i></p>`:''}</div>`;
+  const more=[
+    f.published&&['Опубликован',f.published],f.effective&&['Вступление в силу',f.effective],
+    f.details_ru&&['Разбор',f.details_ru],f.affects_ru&&['На кого влияет',f.affects_ru],
+    f.penalties_ru&&['Ответственность и штрафы',f.penalties_ru],f.actions_ru&&['Общие практические действия',f.actions_ru]
+  ].filter(Boolean);
   const title=(S.lang==='es'?(f.title_es||f.title_ru):(f.title_ru||f.title_es))||'';
-  return `<div class="card ${esc(f._imp)}">
+  return `<article class="item sev-${esc(f._imp)}">
+   <div class="sev">${IMPS[f._imp]}</div>
    <h3>${esc(title)}</h3>
-   <div class="tag">${tags}${dates?'<br>'+esc(dates):''}</div>
+   <div class="meta">${meta}</div>
    <div class="cols ${ru&&es?'':'one'}">${ru?colRu:''}${es?colEs:''}</div>
-   ${f.source_url?`<p><b>Первоисточник:</b> ${link(f.source_url)}</p>`:''}
-   ${(f.secondary_urls||[]).length?`<p><b>Вторичные:</b> ${f.secondary_urls.map(link).join('<br>')}</p>`:''}
-  </div>`;
+   ${more.length?`<details><summary>Подробнее</summary><div class="more">${more.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div></details>`:''}
+   ${(f.source_url||(f.secondary_urls||[]).length)?`<div class="srcs">${f.source_url?`<p><b>Первоисточник:</b> ${link(f.source_url)}</p>`:''}${(f.secondary_urls||[]).length?`<p><b>Вторичные источники:</b><br>${f.secondary_urls.map(link).join('<br>')}</p>`:''}</div>`:''}
+  </article>`;
 }
 function renderFeed(){
   const list=ITEMS.filter(f=>matches(f));
-  $('#count').textContent=`Найдено: ${list.length}`;
-  if(!list.length){$('#out').innerHTML='<div class="empty">Ничего не найдено. Попробуйте сбросить часть фильтров.</div>';return}
+  pills(list.length?`Найдено: ${list.length}`:'Ничего не найдено');
+  if(!list.length){$('#out').innerHTML='<div class="empty">Ничего не найдено. Уберите часть фильтров или выберите период «Всё».</div>';return}
   const byRep=new Map();
   list.forEach(f=>{if(!byRep.has(f._r))byRep.set(f._r,[]);byRep.get(f._r).push(f)});
   $('#out').innerHTML=[...byRep].map(([r,fs])=>{
     fs.sort((a,b)=>IORD.indexOf(a._imp)-IORD.indexOf(b._imp)||(itemDate(b)||'').localeCompare(itemDate(a)||''));
-    const upd=fs.filter(f=>f._kind==='update');
-    return `<section class="rep"><h2>Отчёт за ${fmt(r.period?.start)} – ${fmt(r.period?.end)} <span class="sub">(запуск ${fmt(r.run_date)})</span></h2>
+    return `<section><h2 class="rep">Отчёт за ${fmt(r.period?.start)} – ${fmt(r.period?.end)} <span>запуск ${fmt(r.run_date)}</span></h2>
     ${r.no_changes&&!fs.length?'<p>Изменений нет / Sin novedades</p>':''}
     ${fs.map(card).join('')}
-    <details><summary>Источники и ограничения проверки</summary>
-     ${(r.sources_checked||[]).length?'<p><b>Проверено:</b> '+r.sources_checked.map(esc).join('; ')+'</p>':''}
-     ${(r.sources_unavailable||[]).length?'<p><b>Недоступно / не проверено:</b> '+r.sources_unavailable.map(esc).join('; ')+'</p>':''}
-     ${r.notes?`<p>${esc(r.notes)}</p>`:''}
+    <details><summary>Какие источники проверены</summary>
+     ${(r.sources_checked||[]).length?'<p class="srcs"><b>Проверено:</b> '+r.sources_checked.map(esc).join('; ')+'</p>':''}
+     ${(r.sources_unavailable||[]).length?'<p class="srcs"><b>Не проверено напрямую:</b> '+r.sources_unavailable.map(esc).join('; ')+'</p>':''}
+     ${r.notes?`<p class="srcs">${esc(r.notes)}</p>`:''}
     </details></section>`;
   }).join('');
 }
@@ -257,38 +320,36 @@ function renderDeadlines(){
   const ok=d=>(!S.cat.size||S.cat.has(d.category))&&(!S.lvl.size||S.lvl.has(d.level_code))&&(!S.q||JSON.stringify(d).toLowerCase().includes(S.q.toLowerCase()));
   const all=DEADLINES.filter(ok);
   const up=all.filter(d=>d.date>=TODAY),past=all.filter(d=>d.date<TODAY).reverse();
-  $('#count').textContent=`Сроков впереди: ${up.length}`;
+  pills(`Сроков впереди: ${up.length}`);
   const row=d=>{
     const n=daysTo(d.date);const cls=n<=7?'soon':n<=21?'near':'';
-    const left=n===0?'сегодня':n>0?`через ${n} дн.`:`${-n} дн. назад`;
-    return `<div class="dl ${cls}"><div class="when"><div class="d">${fmt(d.date)}</div><div class="left">${left}</div></div>
-     <div class="t">${esc(d.title)}<div class="sub">${esc(CATS[d.category]||'')}${d.level_code?' · '+esc(LVLS[d.level_code]||''):''}${d.url?' · '+link(d.url):''}</div></div></div>`};
+    const left=n===0?'сегодня':n>0?`через ${n} ${plural(n,'день','дня','дней')}`:`${-n} ${plural(-n,'день','дня','дней')} назад`;
+    return `<div class="dl ${cls}"><div><div class="d">${fmt(d.date)}</div><div class="left">${left}</div></div>
+     <div class="t">${esc(d.title)}<div class="meta"><span>${esc(CATS[d.category]||'')}</span>${d.level_code?`<span>${esc(LVLS[d.level_code]||'')}</span>`:''}</div>${d.url?`<div class="srcs">${link(d.url)}</div>`:''}</div></div>`};
   const MN=['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'];
   let html='',cur='';
-  for(const d of up){const m=d.date.slice(0,7);if(m!==cur){cur=m;html+=`<div class="month">${MN[+m.slice(5)-1]} ${m.slice(0,4)}</div>`}html+=row(d)}
+  for(const d of up){const m=d.date.slice(0,7);if(m!==cur){cur=m;html+=`<h2 class="mhead">${MN[+m.slice(5)-1]} ${m.slice(0,4)}</h2>`}html+=row(d)}
   if(!up.length)html='<div class="empty">Предстоящих сроков нет.</div>';
   if(past.length)html+=`<details><summary>Прошедшие сроки (${past.length})</summary>${past.map(row).join('')}</details>`;
-  html+='<p class="sub">В режиме «Сроки» фильтры по важности и периоду не применяются; работают категория, уровень и поиск. Список сроков не исчерпывающий: в него попадают только сроки из найденных актов.</p>';
+  html+='<p class="note">В этом разделе работают категория, уровень и поиск; фильтры по важности и периоду не применяются. Список не исчерпывающий: в него попадают только сроки из найденных актов.</p>';
   $('#out').innerHTML=html;
 }
 function render(){
-  chipRow('#rImp',IMPS,S.imp,'imp');chipRow('#rCat',CATS,S.cat,'cat');chipRow('#rLvl',LVLS,S.lvl,'lvl');
-  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.view===S.view));
-  document.querySelectorAll('.pre').forEach(b=>b.classList.toggle('on',b.dataset.p===S.p));
-  pills();
+  chipRow('#cImp',IMPS,S.imp,'imp');chipRow('#cCat',CATS,S.cat,'cat');chipRow('#cLvl',LVLS,S.lvl,'lvl');presetRow();
+  document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===S.view));
+  kpis();
   S.view==='deadlines'?renderDeadlines():renderFeed();
   toHash();
 }
 
-/* ---------- events ---------- */
+/* ---------- события ---------- */
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{S.view=b.dataset.view;render()});
-document.querySelectorAll('.pre').forEach(b=>b.onclick=()=>{S.p=b.dataset.p;S.from='';S.to='';syncControls();render()});
 $('#from').onchange=e=>{S.from=e.target.value;S.p='custom';render()};
 $('#to').onchange=e=>{S.to=e.target.value;S.p='custom';render()};
 $('#df').onchange=e=>{S.df=e.target.value;render()};
 $('#lang').onchange=e=>{S.lang=e.target.value;render()};
 let qt;$('#q').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{S.q=e.target.value.trim();render()},200)};
-$('#ftoggle').onclick=()=>$('#filters').classList.toggle('open');
+$('#ftoggle').onclick=()=>{const o=$('#filters').classList.toggle('open');$('#ftoggle').setAttribute('aria-expanded',o)};
 window.addEventListener('hashchange',()=>{fromHash();syncControls();render()});
 load();
 </script>
