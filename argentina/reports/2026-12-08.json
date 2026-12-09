@@ -1,7 +1,14 @@
 {
   "run_date": "2026-12-09",
-  "period": {"start": "2026-12-01", "end": "2026-12-08"},
-  "counts": {"high": 0, "medium": 1, "low": 0},
+  "period": {
+    "start": "2026-12-01",
+    "end": "2026-12-08"
+  },
+  "counts": {
+    "high": 0,
+    "medium": 1,
+    "low": 0
+  },
   "findings": [
     {
       "id": "SMVM-RES-4-2026",
@@ -25,7 +32,11 @@
       "secondary_urls": [
         "https://blogdelcontador.com.ar/?p=47175",
         "https://www.lanacion.com.ar/economia/como-quedo-el-salario-minimo-vital-y-movil-en-diciembre-2026-nid03122026/"
-      ]
+      ],
+      "category": "labor",
+      "level_code": "federal",
+      "published_iso": "2026-09-02",
+      "effective_iso": "2026-12-01"
     }
   ],
   "updates": [],
@@ -36,7 +47,12 @@
       "level": "Федеральный",
       "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: ARCA, режимы удержания/перцепции IVA в системе SIRE (вступление 01.12.2026)",
       "summary_ru": "По вторичному источнику, ARCA сделала обязательным включение ряда режимов удержания и перцепции IVA в SIRE, вступление в силу 01.12.2026. Номер резолюции не установлен. Касается агентов удержания/перцепции; применимость к S.A. зависит от её статуса агента.",
-      "secondary_urls": ["https://comercioyjusticia.info/leyes-y-comentarios/la-arca-oficializo-la-incorporacion-obligatoria-de-nuevos-regimenes-de-retencion-y-percepcion-de-iva-al-sistema-sire/"]
+      "secondary_urls": [
+        "https://comercioyjusticia.info/leyes-y-comentarios/la-arca-oficializo-la-incorporacion-obligatoria-de-nuevos-regimenes-de-retencion-y-percepcion-de-iva-al-sistema-sire/"
+      ],
+      "category": "tax",
+      "level_code": "federal",
+      "effective_iso": "2026-12-01"
     },
     {
       "id": "ARCA-FAL",
@@ -44,7 +60,12 @@
       "level": "Федеральный",
       "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: ARCA, перенос графика Fondo de Asistencia Laboral (FAL)",
       "summary_ru": "По вторичному источнику, график режима FAL сдвинут: действие для деклараций за период декабрь 2026 и далее, вступление с 01.12.2026. Номер резолюции не установлен. Касается работодателей частного сектора.",
-      "secondary_urls": ["https://aldiaargentina.microjuris.com/2026/10/26/legislacion-fal-arca-ajusta-el-cronograma-a-diciembre-de-2026/"]
+      "secondary_urls": [
+        "https://aldiaargentina.microjuris.com/2026/10/26/legislacion-fal-arca-ajusta-el-cronograma-a-diciembre-de-2026/"
+      ],
+      "category": "labor",
+      "level_code": "federal",
+      "effective_iso": "2026-12-01"
     },
     {
       "id": "BILL-LGS",
@@ -52,23 +73,59 @@
       "level": "Федеральный (законопроект)",
       "title_ru": "Законопроект новой Ley General de Sociedades (отмена Ley 19.550): стадия на 01–08.12.2026 не подтверждена",
       "summary_ru": "Проект внесён Исполнительной властью 29.05.2026 и находится в Senado; в августе 2026 сообщали о правках. Смену стадии за период нужно проверить на senado.gob.ar и hcdn.gob.ar.",
-      "source_url": "https://www.senado.gob.ar/prensa/24005/noticias"
+      "source_url": "https://www.senado.gob.ar/prensa/24005/noticias",
+      "category": "corporate",
+      "level_code": "federal",
+      "published_iso": "2026-05-29"
     },
     {
       "id": "SALTA-GENERAL",
       "topic": "Провинция Сальта",
       "level": "Провинциальный",
       "title_ru": "Сальта: изменения DGR Salta и регистрационного органа за период не подтверждены",
-      "summary_ru": "Доступны были только обзорные страницы. Нужна прямая проверка сайтов Dirección General de Rentas Salta и Dirección de Personas Jurídicas Salta."
+      "summary_ru": "Доступны были только обзорные страницы. Нужна прямая проверка сайтов Dirección General de Rentas Salta и Dirección de Personas Jurídicas Salta.",
+      "category": "other",
+      "level_code": "provincial"
     }
   ],
   "sources_checked": [
-    "Boletín Oficial (страницы отдельных актов)", "ARCA", "BCRA", "Consejo del Salario / Secretaría de Trabajo",
-    "Senado / argentina.gob.ar (законопроект LGS)", "DGR Salta (только обзорные страницы)"
+    "Boletín Oficial (страницы отдельных актов)",
+    "ARCA",
+    "BCRA",
+    "Consejo del Salario / Secretaría de Trabajo",
+    "Senado / argentina.gob.ar (законопроект LGS)",
+    "DGR Salta (только обзорные страницы)"
   ],
   "sources_unavailable": [
-    "Сплошной обход выпусков Boletín Oficial за 01–08.12.2026", "Congreso (hcdn/senado) напрямую", "UIF", "SRT",
-    "Registro Público / Personas Jurídicas Сальты", "Налоговый орган Сальты (основные страницы)"
+    "Сплошной обход выпусков Boletín Oficial за 01–08.12.2026",
+    "Congreso (hcdn/senado) напрямую",
+    "UIF",
+    "SRT",
+    "Registro Público / Personas Jurídicas Сальты",
+    "Налоговый орган Сальты (основные страницы)"
   ],
-  "notes": "Первый запуск. Отчёт описывает подтверждённые факты и не является юридическим заключением."
+  "notes": "Первый запуск. Отчёт описывает подтверждённые факты и не является юридическим заключением.",
+  "deadlines": [
+    {
+      "date_iso": "2026-12-18",
+      "title_ru": "ARCA: срок исполнения пропущенных формальных обязанностей и условий снижения штрафов (RG 5927/2026, Ley 27.826, Título III, art. 17)",
+      "category": "tax",
+      "level_code": "federal",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350245/20261112"
+    },
+    {
+      "date_iso": "2026-12-23",
+      "title_ru": "ARCA: уплата налога на банковские дебеты и кредиты за операции 16–22.12.2026 (RG 5847/2026)",
+      "category": "tax",
+      "level_code": "federal",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/341998/20260515"
+    },
+    {
+      "date_iso": "2026-12-30",
+      "title_ru": "ARCA: срок подачи заявок в специальных режимах рассрочки по RG 5858 и RG 5875 (продлён RG 5920/2026); применимость зависит от статуса компании",
+      "category": "tax",
+      "level_code": "federal",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349883/20261030"
+    }
+  ]
 }

@@ -6,69 +6,209 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Мониторинг права Аргентины</title>
 <style>
-:root{--bg:#f7f7f5;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--bd:#dcdcd6;--hi:#b3261e;--mid:#a86a00;--lo:#2e7d32;--acc:#2456a6}
-@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ececea;--mut:#9a9a94;--card:#1f1f1d;--bd:#34342f;--hi:#ff8a80;--mid:#ffc266;--lo:#81c784;--acc:#8ab4f8}}
+:root{--bg:#f7f7f5;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--bd:#dcdcd6;--hi:#b3261e;--mid:#a86a00;--lo:#2e7d32;--man:#6b6b66;--acc:#2456a6;--accbg:#e6eefb}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ececea;--mut:#9a9a94;--card:#1f1f1d;--bd:#34342f;--hi:#ff8a80;--mid:#ffc266;--lo:#81c784;--man:#9a9a94;--acc:#8ab4f8;--accbg:#22314d}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header,main{max-width:1000px;margin:0 auto;padding:16px}
-h1{font-size:20px;margin:8px 0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+h1{font-size:20px;margin:14px 0 2px}
 .sub{color:var(--mut);font-size:13px}
-.bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-select,input{background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;font:inherit}
-input{flex:1;min-width:160px}
-.rep{margin:20px 0}
-.rep h2{font-size:16px;margin:0 0 4px}
-.counts span{display:inline-block;margin-right:12px;font-size:13px}
+.filters{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--bd);padding:8px 0;margin-top:8px;max-height:85vh;overflow:auto}
+.row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.lbl{font-size:12px;color:var(--mut);min-width:78px}
+.chip,.tab,.pre{border:1px solid var(--bd);background:var(--card);color:var(--fg);border-radius:999px;padding:4px 11px;font:inherit;font-size:13px;cursor:pointer}
+.chip.on,.tab.on,.pre.on{background:var(--accbg);border-color:var(--acc);color:var(--acc);font-weight:600}
+.chip .n{color:var(--mut);font-weight:400;margin-left:4px}
+.chip.zero{opacity:.45}
+.tab{border-radius:8px;padding:6px 14px}
+select,input{background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:5px 8px;font:inherit;font-size:13px}
+input[type=search]{flex:1;min-width:150px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px}
+.pill{background:var(--accbg);color:var(--acc);border-radius:999px;padding:2px 4px 2px 10px;cursor:pointer;border:0;font:inherit;font-size:12px}
+.pill b{margin-left:5px;padding:0 5px}
+.reset{background:none;border:0;color:var(--acc);cursor:pointer;font:inherit;font-size:13px;text-decoration:underline}
+.ftoggle{display:none}
+@media(max-width:700px){.ftoggle{display:inline-block}.fbody{display:none}.filters.open .fbody{display:block}.lbl{min-width:100%}}
+.rep{margin:22px 0}
+.rep h2{font-size:15px;margin:0 0 4px;color:var(--mut);font-weight:600}
 .card{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--bd);border-radius:8px;padding:12px 14px;margin:10px 0}
-.card.high{border-left-color:var(--hi)}.card.medium{border-left-color:var(--mid)}.card.low{border-left-color:var(--lo)}
+.card.high{border-left-color:var(--hi)}.card.medium{border-left-color:var(--mid)}.card.low{border-left-color:var(--lo)}.card.manual{border-left-color:var(--man);border-style:dashed;border-left-style:solid}
 .card h3{font-size:15px;margin:0 0 6px}
 .tag{font-size:12px;color:var(--mut);margin-bottom:6px}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cols.one{grid-template-columns:1fr}
 @media(max-width:700px){.cols{grid-template-columns:1fr}}
 .col h4{margin:8px 0 2px;font-size:12px;text-transform:uppercase;color:var(--mut);letter-spacing:.04em}
 .col p{margin:2px 0 6px}
 a{color:var(--acc);word-break:break-all}
 details{margin-top:8px}
 summary{cursor:pointer;color:var(--mut);font-size:13px}
-.warn{color:var(--mid)}
-.empty{color:var(--mut);padding:20px 0}
+.empty{color:var(--mut);padding:24px 0}
+.month{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);margin:20px 0 6px}
+.dl{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;margin:8px 0}
+.dl .when{min-width:96px}
+.dl .d{font-weight:700}
+.dl .left{font-size:12px;color:var(--mut)}
+.dl.soon{border-left:5px solid var(--hi)}
+.dl.near{border-left:5px solid var(--mid)}
+.dl .t{flex:1}
 </style>
 </head>
 <body>
-<header>
+<div class="wrap">
 <h1>Мониторинг законодательства Аргентины (S.A.)</h1>
 <div class="sub">Провинция Сальта · акционеры: 95% нерезидент, 5% резидент · только факты, без юридических заключений</div>
-<div class="bar">
-<select id="imp"><option value="">Любая важность</option><option value="high">🔴 Высокая</option><option value="medium">🟡 Средняя</option><option value="low">🟢 Низкая</option></select>
-<select id="topic"><option value="">Любая тема</option></select>
-<input id="q" type="search" placeholder="Поиск по тексту (рус / esp)">
+
+<div class="filters" id="filters">
+ <div class="row">
+  <button class="tab" data-view="feed">Лента</button>
+  <button class="tab" data-view="deadlines">Сроки</button>
+  <input id="q" type="search" placeholder="Поиск (рус / esp)">
+  <button class="chip ftoggle" id="ftoggle">Фильтры ▾</button>
+ </div>
+ <div class="fbody">
+  <div class="row" id="rImp"><span class="lbl">Важность</span></div>
+  <div class="row" id="rCat"><span class="lbl">Категория</span></div>
+  <div class="row" id="rLvl"><span class="lbl">Уровень</span></div>
+  <div class="row" id="rDate"><span class="lbl">Период</span>
+   <button class="pre" data-p="week">Эта неделя</button>
+   <button class="pre" data-p="4w">4 недели</button>
+   <button class="pre" data-p="3m">3 месяца</button>
+   <button class="pre" data-p="all">Всё</button>
+   <input type="date" id="from" aria-label="С"> <span class="sub">–</span> <input type="date" id="to" aria-label="По">
+  </div>
+  <div class="row"><span class="lbl">Какая дата</span>
+   <select id="df"><option value="published">Дата публикации акта</option><option value="effective">Дата вступления в силу</option><option value="deadline">Срок исполнения</option></select>
+   <span class="lbl" style="margin-left:10px">Язык</span>
+   <select id="lang"><option value="both">RU + ES</option><option value="ru">Только RU</option><option value="es">Solo ES</option></select>
+  </div>
+ </div>
+ <div class="row pills" id="pills"></div>
 </div>
-</header>
+
 <main id="out"><div class="empty">Загрузка…</div></main>
+</div>
 <script>
-const IMP={high:'🔴 Высокая',medium:'🟡 Средняя',low:'🟢 Низкая'};
+const CATS={tax:'Налоги',fx:'Валюта',corporate:'Корпоративное право',labor:'Труд',compliance:'Комплаенс',other:'Прочее'};
+const LVLS={federal:'Федеральный',provincial:'Провинциальный'};
+const IMPS={high:'🔴 Высокая',medium:'🟡 Средняя',low:'🟢 Низкая',manual:'⚠ Ручная проверка'};
+const IORD=['high','medium','low','manual'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const link=u=>/^https?:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`:esc(u);
-let REPORTS=[];
+const fmt=d=>d?d.split('-').reverse().join('.'):'';
+const TODAY=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const addDays=(iso,n)=>{const d=new Date(iso+'T00:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)};
+const daysTo=iso=>Math.round((new Date(iso+'T00:00:00Z')-new Date(TODAY+'T00:00:00Z'))/864e5);
+const PRESET_DAYS={week:7,'4w':28,'3m':92};
+
+let REPORTS=[],ITEMS=[],DEADLINES=[];
+const S={view:'feed',lang:'both',q:'',imp:new Set(),cat:new Set(),lvl:new Set(),p:'all',from:'',to:'',df:'published'};
+
+/* ---------- URL state ---------- */
+function toHash(){
+  const u=new URLSearchParams();
+  if(S.view!=='feed')u.set('v',S.view);
+  if(S.lang!=='both')u.set('l',S.lang);
+  if(S.q)u.set('q',S.q);
+  if(S.imp.size)u.set('imp',[...S.imp].join(','));
+  if(S.cat.size)u.set('cat',[...S.cat].join(','));
+  if(S.lvl.size)u.set('lvl',[...S.lvl].join(','));
+  if(S.p!=='all')u.set('p',S.p);
+  if(S.from)u.set('from',S.from);
+  if(S.to)u.set('to',S.to);
+  if(S.df!=='published')u.set('df',S.df);
+  const h=u.toString();
+  history.replaceState(null,'',h?'#'+h:location.pathname+location.search);
+}
+function fromHash(){
+  const u=new URLSearchParams(location.hash.slice(1));
+  S.view=u.get('v')||'feed';S.lang=u.get('l')||'both';S.q=u.get('q')||'';
+  ['imp','cat','lvl'].forEach(k=>S[k]=new Set((u.get(k)||'').split(',').filter(Boolean)));
+  S.p=u.get('p')||'all';S.from=u.get('from')||'';S.to=u.get('to')||'';S.df=u.get('df')||'published';
+}
+
+/* ---------- data ---------- */
 async function load(){
   try{
     const idx=await (await fetch('reports/index.json',{cache:'no-store'})).json();
     REPORTS=(await Promise.all(idx.reports.map(async f=>{
       try{return await (await fetch('reports/'+f,{cache:'no-store'})).json()}catch(e){return null}
     }))).filter(Boolean).sort((a,b)=>(b.period?.end||'').localeCompare(a.period?.end||''));
-    const topics=[...new Set(REPORTS.flatMap(r=>[...(r.findings||[]),...(r.manual_check||[])].map(f=>f.topic).filter(Boolean)))];
-    $('#topic').innerHTML='<option value="">Любая тема</option>'+topics.map(t=>`<option>${esc(t)}</option>`).join('');
-    render();
-  }catch(e){$('#out').innerHTML='<div class="empty">Не удалось загрузить reports/index.json</div>'}
+  }catch(e){$('#out').innerHTML='<div class="empty">Не удалось загрузить reports/index.json</div>';return}
+  const seen=new Set();
+  for(const r of REPORTS){
+    for(const [key,kind] of [['findings','finding'],['updates','update'],['manual_check','manual']]){
+      for(const f of (r[key]||[])){
+        ITEMS.push({...f,_kind:kind,_r:r,_imp:kind==='manual'?'manual':(f.importance||'low')});
+        if(f.deadline_iso)addDl(f.deadline_iso,f.title_ru||f.title_es,f,seen);
+      }
+    }
+    for(const d of (r.deadlines||[]))addDl(d.date_iso,d.title_ru,d,seen);
+  }
+  DEADLINES.sort((a,b)=>a.date.localeCompare(b.date));
+  fromHash();syncControls();render();
 }
-function card(f,kind){
-  const imp=f.importance||'';
-  return `<div class="card ${esc(imp)}">
-  <h3>${esc(f.title_ru||f.title_es||'')}</h3>
-  <div class="tag">${IMP[imp]||''} ${f.topic?'· '+esc(f.topic):''} ${f.level?'· '+esc(f.level):''} ${kind==='manual'?'· <span class="warn">ручная проверка</span>':''}</div>
-  <div class="cols">
-   <div class="col"><h4>🇷🇺 Русский</h4>
+function addDl(date,title,src,seen){
+  if(!date)return;const k=date+'|'+title;if(seen.has(k))return;seen.add(k);
+  DEADLINES.push({date,title,category:src.category||'other',level_code:src.level_code||'',url:src.source_url||''});
+}
+const itemDate=f=>S.df==='effective'?(f.effective_iso||null):S.df==='deadline'?(f.deadline_iso||null):(f.published_iso||f._r.period?.end||null);
+
+function dateBounds(){
+  let from=S.from,to=S.to;
+  if(S.p&&S.p!=='all'&&S.p!=='custom'){from=addDays(TODAY,-PRESET_DAYS[S.p]);to=''}
+  return {from,to};
+}
+function matches(f,ex){
+  if(ex!=='imp'&&S.imp.size&&!S.imp.has(f._imp))return false;
+  if(ex!=='cat'&&S.cat.size&&!S.cat.has(f.category||'other'))return false;
+  if(ex!=='lvl'&&S.lvl.size&&!S.lvl.has(f.level_code||''))return false;
+  if(S.q&&!JSON.stringify(f,(k,v)=>k==='_r'?undefined:v).toLowerCase().includes(S.q.toLowerCase()))return false;
+  const {from,to}=dateBounds();
+  if(from||to){const d=itemDate(f);if(!d)return false;if(from&&d<from)return false;if(to&&d>to)return false}
+  return true;
+}
+
+/* ---------- controls ---------- */
+function chipRow(id,map,set,key){
+  const row=$(id);row.querySelectorAll('.chip').forEach(e=>e.remove());
+  for(const [k,label] of Object.entries(map)){
+    const n=ITEMS.filter(f=>matches(f,key)&&(key==='imp'?f._imp===k:key==='cat'?(f.category||'other')===k:(f.level_code||'')===k)).length;
+    const b=document.createElement('button');
+    b.className='chip'+(set.has(k)?' on':'')+(n===0&&!set.has(k)?' zero':'');
+    b.innerHTML=`${esc(label)}<span class="n">${n}</span>`;
+    b.onclick=()=>{set.has(k)?set.delete(k):set.add(k);render()};
+    row.appendChild(b);
+  }
+}
+function syncControls(){
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.view===S.view));
+  document.querySelectorAll('.pre').forEach(b=>b.classList.toggle('on',b.dataset.p===S.p));
+  $('#from').value=S.from;$('#to').value=S.to;$('#df').value=S.df;$('#lang').value=S.lang;$('#q').value=S.q;
+}
+function pills(){
+  const P=[];
+  const add=(t,fn)=>P.push([t,fn]);
+  S.imp.forEach(k=>add(IMPS[k],()=>S.imp.delete(k)));
+  S.cat.forEach(k=>add(CATS[k],()=>S.cat.delete(k)));
+  S.lvl.forEach(k=>add(LVLS[k],()=>S.lvl.delete(k)));
+  if(S.p!=='all'&&S.p!=='custom')add({week:'Эта неделя','4w':'4 недели','3m':'3 месяца'}[S.p],()=>{S.p='all'});
+  if(S.from||S.to)add(`${S.from?fmt(S.from):'…'} – ${S.to?fmt(S.to):'…'}`,()=>{S.from='';S.to='';S.p='all'});
+  if(S.q)add('«'+S.q+'»',()=>{S.q=''});
+  const el=$('#pills');el.innerHTML='';
+  P.forEach(([t,fn])=>{const b=document.createElement('button');b.className='pill';b.innerHTML=esc(t)+'<b>×</b>';b.onclick=()=>{fn();syncControls();render()};el.appendChild(b)});
+  if(P.length){const r=document.createElement('button');r.className='reset';r.textContent='Сбросить всё';
+    r.onclick=()=>{S.imp.clear();S.cat.clear();S.lvl.clear();S.q='';S.p='all';S.from='';S.to='';syncControls();render()};el.appendChild(r)}
+  const c=document.createElement('span');c.className='sub';c.id='count';el.appendChild(c);
+}
+
+/* ---------- rendering ---------- */
+function card(f){
+  const ru=S.lang!=='es',es=S.lang!=='ru';
+  const tags=[IMPS[f._imp],CATS[f.category||'other'],f.level||LVLS[f.level_code]].filter(Boolean).map(esc).join(' · ');
+  const dates=[f.published_iso&&'публикация '+fmt(f.published_iso),f.effective_iso&&'в силу '+fmt(f.effective_iso),f.deadline_iso&&'срок '+fmt(f.deadline_iso)].filter(Boolean).join(' · ');
+  const colRu=`<div class="col"><h4>🇷🇺 Русский</h4>
     ${f.act_ru?`<p><b>Акт:</b> ${esc(f.act_ru)}</p>`:''}
     ${f.published?`<p><b>Опубликован:</b> ${esc(f.published)}</p>`:''}
     ${f.effective?`<p><b>Вступление в силу:</b> ${esc(f.effective)}</p>`:''}
@@ -79,40 +219,77 @@ function card(f,kind){
      ${f.affects_ru?`<h4>На кого влияет</h4><p>${esc(f.affects_ru)}</p>`:''}
      ${f.penalties_ru?`<h4>Ответственность и штрафы</h4><p>${esc(f.penalties_ru)}</p>`:''}
      ${f.actions_ru?`<h4>Общие практические действия</h4><p>${esc(f.actions_ru)}</p>`:''}
-    </details></div>
-   <div class="col"><h4>🇪🇸 Español</h4>
+    </details></div>`;
+  const colEs=`<div class="col"><h4>🇪🇸 Español</h4>
     ${f.act_es?`<p><b>Acto:</b> ${esc(f.act_es)}</p>`:''}
     ${f.title_es?`<p>${esc(f.title_es)}</p>`:''}
     ${f.summary_es?`<p>${esc(f.summary_es)}</p>`:''}
-    ${f.quote_es?`<p><i>«${esc(f.quote_es)}»</i></p>`:''}</div>
-  </div>
-  ${f.source_url?`<p><b>Первоисточник:</b> ${link(f.source_url)}</p>`:''}
-  ${(f.secondary_urls||[]).length?`<p><b>Вторичные:</b> ${f.secondary_urls.map(link).join('<br>')}</p>`:''}
+    ${f.quote_es?`<p><i>«${esc(f.quote_es)}»</i></p>`:''}</div>`;
+  const title=(S.lang==='es'?(f.title_es||f.title_ru):(f.title_ru||f.title_es))||'';
+  return `<div class="card ${esc(f._imp)}">
+   <h3>${esc(title)}</h3>
+   <div class="tag">${tags}${dates?'<br>'+esc(dates):''}</div>
+   <div class="cols ${ru&&es?'':'one'}">${ru?colRu:''}${es?colEs:''}</div>
+   ${f.source_url?`<p><b>Первоисточник:</b> ${link(f.source_url)}</p>`:''}
+   ${(f.secondary_urls||[]).length?`<p><b>Вторичные:</b> ${f.secondary_urls.map(link).join('<br>')}</p>`:''}
   </div>`;
 }
-function render(){
-  const imp=$('#imp').value,top=$('#topic').value,q=$('#q').value.trim().toLowerCase();
-  const ok=f=>(!imp||f.importance===imp)&&(!top||f.topic===top)&&(!q||JSON.stringify(f).toLowerCase().includes(q));
-  const html=REPORTS.map(r=>{
-    const fs=(r.findings||[]).filter(ok),ms=(r.manual_check||[]).filter(ok),us=(r.updates||[]).filter(ok);
-    if(!fs.length&&!ms.length&&!us.length&&(imp||top||q))return '';
-    const c=r.counts||{};
-    return `<section class="rep"><h2>${esc(r.period?.start)} – ${esc(r.period?.end)} <span class="sub">(запуск ${esc(r.run_date||'')})</span></h2>
-    <div class="counts"><span>🔴 ${c.high??0}</span><span>🟡 ${c.medium??0}</span><span>🟢 ${c.low??0}</span></div>
-    ${r.no_changes?'<p>Изменений нет / Sin novedades</p>':''}
-    ${fs.sort((a,b)=>['high','medium','low'].indexOf(a.importance)-['high','medium','low'].indexOf(b.importance)).map(f=>card(f)).join('')}
-    ${us.length?'<h3>Обновления по ранее сообщённым актам</h3>'+us.map(f=>card(f)).join(''):''}
-    ${ms.length?'<h3>Требуют ручной проверки</h3>'+ms.map(f=>card(f,'manual')).join(''):''}
+function renderFeed(){
+  const list=ITEMS.filter(f=>matches(f));
+  $('#count').textContent=`Найдено: ${list.length}`;
+  if(!list.length){$('#out').innerHTML='<div class="empty">Ничего не найдено. Попробуйте сбросить часть фильтров.</div>';return}
+  const byRep=new Map();
+  list.forEach(f=>{if(!byRep.has(f._r))byRep.set(f._r,[]);byRep.get(f._r).push(f)});
+  $('#out').innerHTML=[...byRep].map(([r,fs])=>{
+    fs.sort((a,b)=>IORD.indexOf(a._imp)-IORD.indexOf(b._imp)||(itemDate(b)||'').localeCompare(itemDate(a)||''));
+    const upd=fs.filter(f=>f._kind==='update');
+    return `<section class="rep"><h2>Отчёт за ${fmt(r.period?.start)} – ${fmt(r.period?.end)} <span class="sub">(запуск ${fmt(r.run_date)})</span></h2>
+    ${r.no_changes&&!fs.length?'<p>Изменений нет / Sin novedades</p>':''}
+    ${fs.map(card).join('')}
     <details><summary>Источники и ограничения проверки</summary>
      ${(r.sources_checked||[]).length?'<p><b>Проверено:</b> '+r.sources_checked.map(esc).join('; ')+'</p>':''}
      ${(r.sources_unavailable||[]).length?'<p><b>Недоступно / не проверено:</b> '+r.sources_unavailable.map(esc).join('; ')+'</p>':''}
      ${r.notes?`<p>${esc(r.notes)}</p>`:''}
     </details></section>`;
   }).join('');
-  $('#out').innerHTML=html||'<div class="empty">Ничего не найдено</div>';
 }
-['imp','topic'].forEach(i=>$('#'+i).addEventListener('change',render));
-$('#q').addEventListener('input',render);
+function renderDeadlines(){
+  const ok=d=>(!S.cat.size||S.cat.has(d.category))&&(!S.lvl.size||S.lvl.has(d.level_code))&&(!S.q||JSON.stringify(d).toLowerCase().includes(S.q.toLowerCase()));
+  const all=DEADLINES.filter(ok);
+  const up=all.filter(d=>d.date>=TODAY),past=all.filter(d=>d.date<TODAY).reverse();
+  $('#count').textContent=`Сроков впереди: ${up.length}`;
+  const row=d=>{
+    const n=daysTo(d.date);const cls=n<=7?'soon':n<=21?'near':'';
+    const left=n===0?'сегодня':n>0?`через ${n} дн.`:`${-n} дн. назад`;
+    return `<div class="dl ${cls}"><div class="when"><div class="d">${fmt(d.date)}</div><div class="left">${left}</div></div>
+     <div class="t">${esc(d.title)}<div class="sub">${esc(CATS[d.category]||'')}${d.level_code?' · '+esc(LVLS[d.level_code]||''):''}${d.url?' · '+link(d.url):''}</div></div></div>`};
+  const MN=['январь','февраль','март','апрель','май','июнь','июль','август','сентябрь','октябрь','ноябрь','декабрь'];
+  let html='',cur='';
+  for(const d of up){const m=d.date.slice(0,7);if(m!==cur){cur=m;html+=`<div class="month">${MN[+m.slice(5)-1]} ${m.slice(0,4)}</div>`}html+=row(d)}
+  if(!up.length)html='<div class="empty">Предстоящих сроков нет.</div>';
+  if(past.length)html+=`<details><summary>Прошедшие сроки (${past.length})</summary>${past.map(row).join('')}</details>`;
+  html+='<p class="sub">В режиме «Сроки» фильтры по важности и периоду не применяются; работают категория, уровень и поиск. Список сроков не исчерпывающий: в него попадают только сроки из найденных актов.</p>';
+  $('#out').innerHTML=html;
+}
+function render(){
+  chipRow('#rImp',IMPS,S.imp,'imp');chipRow('#rCat',CATS,S.cat,'cat');chipRow('#rLvl',LVLS,S.lvl,'lvl');
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b.dataset.view===S.view));
+  document.querySelectorAll('.pre').forEach(b=>b.classList.toggle('on',b.dataset.p===S.p));
+  pills();
+  S.view==='deadlines'?renderDeadlines():renderFeed();
+  toHash();
+}
+
+/* ---------- events ---------- */
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{S.view=b.dataset.view;render()});
+document.querySelectorAll('.pre').forEach(b=>b.onclick=()=>{S.p=b.dataset.p;S.from='';S.to='';syncControls();render()});
+$('#from').onchange=e=>{S.from=e.target.value;S.p='custom';render()};
+$('#to').onchange=e=>{S.to=e.target.value;S.p='custom';render()};
+$('#df').onchange=e=>{S.df=e.target.value;render()};
+$('#lang').onchange=e=>{S.lang=e.target.value;render()};
+let qt;$('#q').oninput=e=>{clearTimeout(qt);qt=setTimeout(()=>{S.q=e.target.value.trim();render()},200)};
+$('#ftoggle').onclick=()=>$('#filters').classList.toggle('open');
+window.addEventListener('hashchange',()=>{fromHash();syncControls();render()});
 load();
 </script>
 </body>
