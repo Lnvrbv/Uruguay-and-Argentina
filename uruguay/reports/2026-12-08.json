@@ -1,0 +1,45 @@
+{
+  "run_date": "2026-12-09",
+  "period": {
+    "start": "2026-12-02",
+    "end": "2026-12-08"
+  },
+  "no_changes": true,
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "updates": [],
+  "manual_check": [
+    {
+      "id": "UY-COVERAGE-2026-12-08",
+      "category": "other",
+      "level_code": "national",
+      "title_ru": "Проверка по первоисточникам за 02–08.12.2026 не завершена: изменений, подтверждённых официальным источником, не найдено",
+      "summary_ru": "Поиск по DGI, BCU, IMPO/Diario Oficial, MTSS и BPS не выявил актов, опубликованных в этот период и подтверждённых первоисточником. Это не означает отсутствия изменений: ежедневные выпуски Diario Oficial, Parlamento, MEF, AIN и URCDP напрямую не просматривались. Найденные в поиске акты опубликованы раньше периода: Resolución DGI 2070/2026 (IRAE и Impuesto al Patrimonio для налогоплательщиков с сельскохозяйственными доходами, опубликована 04.09.2026) и норма BCU об уведомлении о валютном риске по долларовым счетам (по вторичному источнику действует с 01.10.2026; касается банков и вкладчиков-резидентов).",
+      "source_url": "https://www.impo.com.uy/diariooficial/",
+      "secondary_urls": [
+        "https://uy.vlex.com/vid/resolucion-no-2-070-1133350842",
+        "https://www.elobservador.com.uy/economia-y-empresas/aviso-riesgo-cambiario-el-bcu-fijo-la-norma-definitiva-quienes-ahorran-dolares-n6054860"
+      ]
+    }
+  ],
+  "deadlines": [],
+  "sources_checked": [
+    "DGI (через поиск)",
+    "BCU (через поиск)",
+    "IMPO / Diario Oficial (через поиск)",
+    "MTSS и BPS (через поиск)"
+  ],
+  "sources_unavailable": [
+    "Ежедневные выпуски Diario Oficial за 02–08.12.2026",
+    "Parlamento",
+    "MEF",
+    "AIN",
+    "URCDP",
+    "Прямые страницы DGI, BCU, BPS и MTSS"
+  ],
+  "notes": "Первый запуск. Отчёт описывает подтверждённые факты и не является юридическим заключением."
+}

@@ -1,0 +1,32 @@
+{
+  "last_run": "2026-12-09",
+  "last_period": {
+    "start": "2026-12-02",
+    "end": "2026-12-08"
+  },
+  "acts": [
+    {
+      "id": "UY-DGI-RES-2070-2026",
+      "type": "Resolución DGI",
+      "number": "2070/2026",
+      "title": "IRAE e Impuesto al Patrimonio: criterios de liquidación para rentas agropecuarias junto con otras rentas, ejercicios cerrados antes del 01.07.2027",
+      "date": "2026-09-02",
+      "topic": "Налоги",
+      "status": "справочно, вне периода",
+      "last_mentioned": "2026-12-09",
+      "url": "https://uy.vlex.com/vid/resolucion-no-2-070-1133350842"
+    },
+    {
+      "id": "UY-BCU-FX-RISK",
+      "type": "Норма BCU (номер не установлен)",
+      "number": "",
+      "title": "Предупреждение о валютном риске по долларовым счетам: с 01.10.2026 для новых счетов, уведомление действующих до 31.12.2026 (вторичный источник)",
+      "date": "2026-08-21",
+      "topic": "Валюта",
+      "status": "справочно, вне периода, касается банков и вкладчиков-резидентов",
+      "last_mentioned": "2026-12-09",
+      "url": "https://www.elobservador.com.uy/economia-y-empresas/aviso-riesgo-cambiario-el-bcu-fijo-la-norma-definitiva-quienes-ahorran-dolares-n6054860"
+    }
+  ],
+  "bills": []
+}
