@@ -1,0 +1,74 @@
+{
+  "run_date": "2026-12-09",
+  "period": {"start": "2026-12-01", "end": "2026-12-08"},
+  "counts": {"high": 0, "medium": 1, "low": 0},
+  "findings": [
+    {
+      "id": "SMVM-RES-4-2026",
+      "importance": "medium",
+      "topic": "Труд",
+      "level": "Федеральный",
+      "title_ru": "Очередной шаг шкалы минимальной зарплаты (SMVM) с 01.12.2026",
+      "title_es": "Consejo Nacional del Empleo, la Productividad y el Salario Mínimo, Vital y Móvil – Resolución 4/2026",
+      "act_ru": "Резолюция 4/2026 Национального совета по занятости, производительности и SMVM",
+      "act_es": "Resolución 4/2026 (RESOL-2026-4-APN-CNEPYSMVYM#MCH)",
+      "published": "02.09.2026 (Boletín Oficial; акт датирован 01.09.2026)",
+      "effective": "Шаг на декабрь 2026 действует с 01.12.2026; шкала охватывает сентябрь 2026 – апрель 2027 (по вторичным источникам)",
+      "status_ru": "Действует; применяется очередной ежемесячный шаг",
+      "summary_ru": "Совет не достиг согласия, значения установлены актом. С 01.12.2026, по вторичным источникам: 406 400 ARS в месяц (полная законная неделя) и 2 032 ARS в час. Размер связан также с расчётом пособия по безработице (ст. 118 Ley 24.013).",
+      "summary_es": "Los importes de diciembre 2026 constan en fuentes secundarias; el texto oficial figura en el Boletín Oficial.",
+      "details_ru": "Было → стало (по вторичным источникам): октябрь 2026 – 391 200 ARS; декабрь 2026 – 406 400 ARS. Точные суммы по месяцам нужно сверить с таблицей в оригинале акта.",
+      "affects_ru": "S.A. как работодатель, если есть сотрудники с оплатой на уровне минимальной (при неполной занятости – пропорционально). Акционеры напрямую не затронуты.",
+      "penalties_ru": "В акте напрямую не проверялись; общие санкции за нарушение оплаты труда – по трудовому законодательству.",
+      "actions_ru": "Сверить оплату сотрудников с таблицей SMVM по месяцам; учесть шаги шкалы до апреля 2027.",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/346775/20260902",
+      "secondary_urls": [
+        "https://blogdelcontador.com.ar/?p=47175",
+        "https://www.lanacion.com.ar/economia/como-quedo-el-salario-minimo-vital-y-movil-en-diciembre-2026-nid03122026/"
+      ]
+    }
+  ],
+  "updates": [],
+  "manual_check": [
+    {
+      "id": "ARCA-SIRE-IVA",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: ARCA, режимы удержания/перцепции IVA в системе SIRE (вступление 01.12.2026)",
+      "summary_ru": "По вторичному источнику, ARCA сделала обязательным включение ряда режимов удержания и перцепции IVA в SIRE, вступление в силу 01.12.2026. Номер резолюции не установлен. Касается агентов удержания/перцепции; применимость к S.A. зависит от её статуса агента.",
+      "secondary_urls": ["https://comercioyjusticia.info/leyes-y-comentarios/la-arca-oficializo-la-incorporacion-obligatoria-de-nuevos-regimenes-de-retencion-y-percepcion-de-iva-al-sistema-sire/"]
+    },
+    {
+      "id": "ARCA-FAL",
+      "topic": "Труд",
+      "level": "Федеральный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: ARCA, перенос графика Fondo de Asistencia Laboral (FAL)",
+      "summary_ru": "По вторичному источнику, график режима FAL сдвинут: действие для деклараций за период декабрь 2026 и далее, вступление с 01.12.2026. Номер резолюции не установлен. Касается работодателей частного сектора.",
+      "secondary_urls": ["https://aldiaargentina.microjuris.com/2026/10/26/legislacion-fal-arca-ajusta-el-cronograma-a-diciembre-de-2026/"]
+    },
+    {
+      "id": "BILL-LGS",
+      "topic": "Корпоративное право",
+      "level": "Федеральный (законопроект)",
+      "title_ru": "Законопроект новой Ley General de Sociedades (отмена Ley 19.550): стадия на 01–08.12.2026 не подтверждена",
+      "summary_ru": "Проект внесён Исполнительной властью 29.05.2026 и находится в Senado; в августе 2026 сообщали о правках. Смену стадии за период нужно проверить на senado.gob.ar и hcdn.gob.ar.",
+      "source_url": "https://www.senado.gob.ar/prensa/24005/noticias"
+    },
+    {
+      "id": "SALTA-GENERAL",
+      "topic": "Провинция Сальта",
+      "level": "Провинциальный",
+      "title_ru": "Сальта: изменения DGR Salta и регистрационного органа за период не подтверждены",
+      "summary_ru": "Доступны были только обзорные страницы. Нужна прямая проверка сайтов Dirección General de Rentas Salta и Dirección de Personas Jurídicas Salta."
+    }
+  ],
+  "sources_checked": [
+    "Boletín Oficial (страницы отдельных актов)", "ARCA", "BCRA", "Consejo del Salario / Secretaría de Trabajo",
+    "Senado / argentina.gob.ar (законопроект LGS)", "DGR Salta (только обзорные страницы)"
+  ],
+  "sources_unavailable": [
+    "Сплошной обход выпусков Boletín Oficial за 01–08.12.2026", "Congreso (hcdn/senado) напрямую", "UIF", "SRT",
+    "Registro Público / Personas Jurídicas Сальты", "Налоговый орган Сальты (основные страницы)"
+  ],
+  "notes": "Первый запуск. Отчёт описывает подтверждённые факты и не является юридическим заключением."
+}

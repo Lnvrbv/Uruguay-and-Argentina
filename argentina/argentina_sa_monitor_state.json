@@ -1,0 +1,14 @@
+{
+  "last_run": "2026-12-09",
+  "last_period": {"start": "2026-12-01", "end": "2026-12-08"},
+  "acts": [
+    {"id": "SMVM-RES-4-2026", "type": "Resolución", "number": "4/2026", "title": "Escala SMVM sep 2026 – abr 2027", "date": "2026-09-02", "topic": "Труд", "status": "vigente, шаг на 01.12.2026", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/346775/20260902"},
+    {"id": "ARCA-RG-5927-2026", "type": "Resolución General ARCA", "number": "5927/2026", "title": "Ley 27.826, Título III, art. 17 (снижение штрафов); сроки до 18.12.2026", "date": "2026-11-12", "topic": "Налоги", "status": "справочно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350245/20261112"},
+    {"id": "ARCA-RG-5920-2026", "type": "Resolución General ARCA", "number": "5920/2026", "title": "Продление срока рассрочки (RG 5858 и 5875) до 30.12.2026", "date": "2026-10-30", "topic": "Налоги", "status": "справочно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349883/20261030"},
+    {"id": "ARCA-RG-5847-2026", "type": "Resolución General ARCA", "number": "5847/2026", "title": "Налог на банковские дебеты/кредиты: срок 23.12.2026 для событий 16–22.12", "date": "2026-05-15", "topic": "Налоги", "status": "справочно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/341998/20260515"},
+    {"id": "BCRA-A-8512", "type": "Comunicación A BCRA", "number": "8512/2026", "title": "Exterior y Cambios (CAMEX 1-1066), замена пп. 14.4.3.1 и 14.4.3.2", "date": "2026-11-26", "topic": "Валютное регулирование", "status": "не разобрано подробно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130"}
+  ],
+  "bills": [
+    {"id": "BILL-LGS", "title": "Nueva Ley General de Sociedades (derogación Ley 19.550)", "stage": "внесён 29.05.2026; рассматривается в Senado; правки в августе 2026", "last_checked": "2026-12-08", "url": "https://www.senado.gob.ar/prensa/24005/noticias"}
+  ]
+}

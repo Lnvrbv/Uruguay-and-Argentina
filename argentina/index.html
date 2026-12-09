@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Мониторинг права Аргентины</title>
+<style>
+:root{--bg:#f7f7f5;--fg:#1d1d1b;--mut:#6b6b66;--card:#fff;--bd:#dcdcd6;--hi:#b3261e;--mid:#a86a00;--lo:#2e7d32;--acc:#2456a6}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ececea;--mut:#9a9a94;--card:#1f1f1d;--bd:#34342f;--hi:#ff8a80;--mid:#ffc266;--lo:#81c784;--acc:#8ab4f8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header,main{max-width:1000px;margin:0 auto;padding:16px}
+h1{font-size:20px;margin:8px 0}
+.sub{color:var(--mut);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+select,input{background:var(--card);color:var(--fg);border:1px solid var(--bd);border-radius:6px;padding:7px 9px;font:inherit}
+input{flex:1;min-width:160px}
+.rep{margin:20px 0}
+.rep h2{font-size:16px;margin:0 0 4px}
+.counts span{display:inline-block;margin-right:12px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--bd);border-radius:8px;padding:12px 14px;margin:10px 0}
+.card.high{border-left-color:var(--hi)}.card.medium{border-left-color:var(--mid)}.card.low{border-left-color:var(--lo)}
+.card h3{font-size:15px;margin:0 0 6px}
+.tag{font-size:12px;color:var(--mut);margin-bottom:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.col h4{margin:8px 0 2px;font-size:12px;text-transform:uppercase;color:var(--mut);letter-spacing:.04em}
+.col p{margin:2px 0 6px}
+a{color:var(--acc);word-break:break-all}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--mut);font-size:13px}
+.warn{color:var(--mid)}
+.empty{color:var(--mut);padding:20px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>Мониторинг законодательства Аргентины (S.A.)</h1>
+<div class="sub">Провинция Сальта · акционеры: 95% нерезидент, 5% резидент · только факты, без юридических заключений</div>
+<div class="bar">
+<select id="imp"><option value="">Любая важность</option><option value="high">🔴 Высокая</option><option value="medium">🟡 Средняя</option><option value="low">🟢 Низкая</option></select>
+<select id="topic"><option value="">Любая тема</option></select>
+<input id="q" type="search" placeholder="Поиск по тексту (рус / esp)">
+</div>
+</header>
+<main id="out"><div class="empty">Загрузка…</div></main>
+<script>
+const IMP={high:'🔴 Высокая',medium:'🟡 Средняя',low:'🟢 Низкая'};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const link=u=>/^https?:\/\//.test(u||'')?`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>`:esc(u);
+let REPORTS=[];
+async function load(){
+  try{
+    const idx=await (await fetch('reports/index.json',{cache:'no-store'})).json();
+    REPORTS=(await Promise.all(idx.reports.map(async f=>{
+      try{return await (await fetch('reports/'+f,{cache:'no-store'})).json()}catch(e){return null}
+    }))).filter(Boolean).sort((a,b)=>(b.period?.end||'').localeCompare(a.period?.end||''));
+    const topics=[...new Set(REPORTS.flatMap(r=>[...(r.findings||[]),...(r.manual_check||[])].map(f=>f.topic).filter(Boolean)))];
+    $('#topic').innerHTML='<option value="">Любая тема</option>'+topics.map(t=>`<option>${esc(t)}</option>`).join('');
+    render();
+  }catch(e){$('#out').innerHTML='<div class="empty">Не удалось загрузить reports/index.json</div>'}
+}
+function card(f,kind){
+  const imp=f.importance||'';
+  return `<div class="card ${esc(imp)}">
+  <h3>${esc(f.title_ru||f.title_es||'')}</h3>
+  <div class="tag">${IMP[imp]||''} ${f.topic?'· '+esc(f.topic):''} ${f.level?'· '+esc(f.level):''} ${kind==='manual'?'· <span class="warn">ручная проверка</span>':''}</div>
+  <div class="cols">
+   <div class="col"><h4>🇷🇺 Русский</h4>
+    ${f.act_ru?`<p><b>Акт:</b> ${esc(f.act_ru)}</p>`:''}
+    ${f.published?`<p><b>Опубликован:</b> ${esc(f.published)}</p>`:''}
+    ${f.effective?`<p><b>Вступление в силу:</b> ${esc(f.effective)}</p>`:''}
+    ${f.status_ru?`<p><b>Статус:</b> ${esc(f.status_ru)}</p>`:''}
+    ${f.summary_ru?`<p>${esc(f.summary_ru)}</p>`:''}
+    <details><summary>Подробнее</summary>
+     ${f.details_ru?`<h4>Разбор</h4><p>${esc(f.details_ru)}</p>`:''}
+     ${f.affects_ru?`<h4>На кого влияет</h4><p>${esc(f.affects_ru)}</p>`:''}
+     ${f.penalties_ru?`<h4>Ответственность и штрафы</h4><p>${esc(f.penalties_ru)}</p>`:''}
+     ${f.actions_ru?`<h4>Общие практические действия</h4><p>${esc(f.actions_ru)}</p>`:''}
+    </details></div>
+   <div class="col"><h4>🇪🇸 Español</h4>
+    ${f.act_es?`<p><b>Acto:</b> ${esc(f.act_es)}</p>`:''}
+    ${f.title_es?`<p>${esc(f.title_es)}</p>`:''}
+    ${f.summary_es?`<p>${esc(f.summary_es)}</p>`:''}
+    ${f.quote_es?`<p><i>«${esc(f.quote_es)}»</i></p>`:''}</div>
+  </div>
+  ${f.source_url?`<p><b>Первоисточник:</b> ${link(f.source_url)}</p>`:''}
+  ${(f.secondary_urls||[]).length?`<p><b>Вторичные:</b> ${f.secondary_urls.map(link).join('<br>')}</p>`:''}
+  </div>`;
+}
+function render(){
+  const imp=$('#imp').value,top=$('#topic').value,q=$('#q').value.trim().toLowerCase();
+  const ok=f=>(!imp||f.importance===imp)&&(!top||f.topic===top)&&(!q||JSON.stringify(f).toLowerCase().includes(q));
+  const html=REPORTS.map(r=>{
+    const fs=(r.findings||[]).filter(ok),ms=(r.manual_check||[]).filter(ok),us=(r.updates||[]).filter(ok);
+    if(!fs.length&&!ms.length&&!us.length&&(imp||top||q))return '';
+    const c=r.counts||{};
+    return `<section class="rep"><h2>${esc(r.period?.start)} – ${esc(r.period?.end)} <span class="sub">(запуск ${esc(r.run_date||'')})</span></h2>
+    <div class="counts"><span>🔴 ${c.high??0}</span><span>🟡 ${c.medium??0}</span><span>🟢 ${c.low??0}</span></div>
+    ${r.no_changes?'<p>Изменений нет / Sin novedades</p>':''}
+    ${fs.sort((a,b)=>['high','medium','low'].indexOf(a.importance)-['high','medium','low'].indexOf(b.importance)).map(f=>card(f)).join('')}
+    ${us.length?'<h3>Обновления по ранее сообщённым актам</h3>'+us.map(f=>card(f)).join(''):''}
+    ${ms.length?'<h3>Требуют ручной проверки</h3>'+ms.map(f=>card(f,'manual')).join(''):''}
+    <details><summary>Источники и ограничения проверки</summary>
+     ${(r.sources_checked||[]).length?'<p><b>Проверено:</b> '+r.sources_checked.map(esc).join('; ')+'</p>':''}
+     ${(r.sources_unavailable||[]).length?'<p><b>Недоступно / не проверено:</b> '+r.sources_unavailable.map(esc).join('; ')+'</p>':''}
+     ${r.notes?`<p>${esc(r.notes)}</p>`:''}
+    </details></section>`;
+  }).join('');
+  $('#out').innerHTML=html||'<div class="empty">Ничего не найдено</div>';
+}
+['imp','topic'].forEach(i=>$('#'+i).addEventListener('change',render));
+$('#q').addEventListener('input',render);
+load();
+</script>
+</body>
+</html>
