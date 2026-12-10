@@ -1,0 +1,38 @@
+{
+ "run_date": "2026-12-10",
+ "period": {
+  "start": "2026-12-10",
+  "end": "2026-12-10"
+ },
+ "counts": {
+  "high": 0,
+  "medium": 0,
+  "low": 0
+ },
+ "no_changes": true,
+ "findings": [],
+ "updates": [],
+ "manual_check": [],
+ "deadlines": [],
+ "sources_checked": [],
+ "sources_unavailable": [],
+ "notes": "Служебный отчёт-пример: содержит только образец проекта резолюции для типового случая, изменений законодательства не содержит.",
+ "resolutions": [
+  {
+   "id": "EXAMPLE-UY-ANNUAL",
+   "finding_id": null,
+   "organ_ru": "Директорат (Directorio)",
+   "doc_ru": "Acta de Directorio",
+   "title_ru": "ПРИМЕР (типовой случай, не из отчёта): созыв годового собрания акционеров",
+   "why_ru": "Это не новое изменение закона, а регулярная процедура: чтобы собрание рассмотрело годовую отчётность и судьбу результатов, директорат принимает решение о его созыве по образцу компании. Образец: uruguay/templates/acta_directorio_convoca_asamblea.txt (форма «Acta de Directorio / RESOLUCIÓN 1: Convocar a Asamblea…»), порядок дня заполнен типовыми пунктами. Статьи Ley 16.060 о сроках и порядке созыва не указаны: их нужно проверить отдельно. Сам протокол собрания акционеров образца в репозитории пока не имеет.",
+   "fill_ru": [
+    "название компании",
+    "дата, время и место или данные видеоконференции",
+    "дата закрытия финансового года",
+    "дополнительные пункты порядка дня",
+    "подписи"
+   ],
+   "body_es": "ACTA DE DIRECTORIO\n\n______ S.A.\n\nEn la ciudad de Montevideo, el ___ de ___ de 20__, a las __:__ horas, el Directorio de ______ S.A., resuelve:\n\nRESOLUCIÓN 1: Convocar a Asamblea Ordinaria de Accionistas para el día ___ de ___ a las ___ horas, [en la sede social / por videoconferencia a través de la aplicación ____, ID de reunión: ___, código de acceso: ___], a efectos de considerar el siguiente orden del día:\n\n1. Designación de accionistas para firmar el acta.\n2. Consideración de la memoria del Directorio, los estados contables y demás documentación del ejercicio cerrado el ___ de ______ de 20__.\n3. Destino de los resultados del ejercicio.\n4. ___\n\nNo habiendo más asuntos que considerar, se levanta la sesión, siendo las __:__ horas.\n\n______________________\n___"
+  }
+ ]
+}
