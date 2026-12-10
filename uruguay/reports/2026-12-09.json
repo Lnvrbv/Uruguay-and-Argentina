@@ -1,0 +1,63 @@
+{
+  "run_date": "2026-12-09",
+  "period": {"start": "2026-12-03", "end": "2026-12-09"},
+  "no_changes": true,
+  "counts": {"high": 0, "medium": 0, "low": 0},
+  "findings": [],
+  "updates": [],
+  "manual_check": [
+    {
+      "id": "UY-DEC-302-2026",
+      "topic": "Налоги",
+      "category": "tax",
+      "level": "Национальный",
+      "level_code": "national",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: Decreto 302/026 — IRAE и IRNR при косвенной продаже уругвайских активов (продажа долей в иностранных компаниях-владельцах)",
+      "title_es": "Decreto 302/026 – Reglamentación de arts. 644 y 658 de la Ley N° 20.446 (enajenaciones indirectas de activos situados en Uruguay, IRAE e IRNR)",
+      "act_ru": "Декрет Исполнительной власти № 302/026 (по вторичному источнику)",
+      "act_es": "Decreto N° 302/026",
+      "published": "03.12.2026 — по вторичному источнику (GRO Consultores: «Presidencia publicó el Decreto 302/026»); выпуск Diario Oficial не установлен",
+      "effective": "Не установлено; переходная норма (ст. 4) по вторичному источнику ссылается на «entrada en vigencia del decreto»",
+      "status_ru": "Не подтверждён первоисточником: страницы IMPO с текстом декрета в этом запуске получить не удалось",
+      "summary_ru": "По вторичному источнику, декрет регламентирует нормы Ley 20.446 (бюджетный закон от 16.12.2025, ст. 644 и 658), по которым доход от продажи долей в нерезидентных компаниях облагается в Уругвае (IRAE/IRNR), если за 365 дней до сделки: (а) более 50% активов такой компании прямо или косвенно находятся в Уругвае; или (б) уругвайские активы превышают 31 500 000 UI и сделкой передаётся более 50% этих активов. Облагаемая уругвайская часть — прибыль, умноженная на долю уругвайских активов в общих активах.",
+      "summary_es": "Según fuente secundaria, el decreto reglamenta la gravabilidad en IRAE e IRNR de las enajenaciones de participaciones en entidades no residentes cuyos activos estén situados mayoritariamente en Uruguay (o superen 31.500.000 UI con transferencia de más del 50% de ellos), y fija el cálculo de la renta de fuente uruguaya en proporción a los activos situados en el país.",
+      "details_ru": "По вторичному источнику: новые ст. 95 bis и 66 ter Decreto 150/007 (оценка активов по учётным правилам нерезидентной компании; пропорциональный расчёт), ст. 11 quáter Decreto 149/007 для IRNR; продажа частями в пределах 365 дней суммируется; исключения для реорганизаций при сохранении не менее 95% участия конечных владельцев в течение двух лет; наследование и раздел имущества супругов не считаются сменой владельца. Ст. 4 (переходная): по операциям с 01.01.2026 до вступления декрета в силу DGI установит срок уплаты «sin multas ni recargos». Резолюция DGI об этом сроке, по вторичному источнику, ещё не найдена.",
+      "affects_ru": "Не меняет текущих обязанностей самой SA. Значимо для владельца, если в будущем акционер-нерезидент (или его вышестоящая компания) продаёт или реструктурирует участие, через которое косвенно владеет уругвайской SA. Обязанности SA по удержанию или информированию во вторичном источнике не описаны.",
+      "penalties_ru": "Не указаны; по переходным операциям (с 01.01.2026) — уплата без штрафов и надбавок в срок, который установит DGI (по вторичному источнику).",
+      "actions_ru": "Сверить текст декрета в IMPO / Diario Oficial; при планировании смены владельцев на любом уровне цепочки участия учитывать этот режим; следить за резолюцией DGI о сроке уплаты по переходным операциям.",
+      "source_url": "",
+      "secondary_urls": [
+        "https://www.gro.com.uy/single-post/ventas-indirectas-de-activos-uruguayos-qu%C3%A9-reglament%C3%B3-el-decreto-302-026-en-el-irae-y-el-irnr-y-c%C3%B3m",
+        "https://www.impo.com.uy/bases/leyes-originales/20446-2025"
+      ]
+    },
+    {
+      "id": "UY-DGI-RES-2439-2026",
+      "topic": "Налоги",
+      "category": "tax",
+      "level": "Национальный",
+      "level_code": "national",
+      "title_ru": "Справочно (вне периода): Resolución DGI 2439/2026 от 29.10.2026 — дивиденды нерезидентным компаниям и порядок, при котором плательщик не удерживает IRNR",
+      "title_es": "Resolución DGI N° 2439/2026 (dividendos pagados a entidades no residentes – procedimiento para no retener IRNR)",
+      "published": "29.10.2026 (дата резолюции по Boletín Informativo DGI, октябрь 2026, № 641)",
+      "summary_ru": "Упомянута в официальном бюллетене DGI за октябрь 2026 вместе с Decreto 255/026 (IRNR на дивиденды, изменения Decreto 149/007) и Decreto 257/026 (IRNR, ст. 190–192 Ley 20.446). Акт опубликован до отслеживаемого периода; текст резолюции в этом запуске не читался. Прямо относится к выплате дивидендов единственному акционеру-нерезиденту — рекомендуется сверить её содержание вручную.",
+      "source_url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/boletines/boletin-informativo-octubre-2026-n-641",
+      "secondary_urls": []
+    }
+  ],
+  "deadlines": [],
+  "resolutions": [],
+  "sources_checked": [
+    "DGI — Boletín Informativo октябрь 2026 (gub.uy, напрямую)",
+    "IMPO — Decreto 290/026 (канаста BPS для пенсионеров, не относится к SA)",
+    "IMPO / Diario Oficial, Presidencia, MEF, BCU, BPS, MTSS, Parlamento, Intendencia de Montevideo — через поиск"
+  ],
+  "sources_unavailable": [
+    "IMPO: страницы Decreto 302/026 (доступ к странице не получен в этом запуске)",
+    "Ежедневные выпуски Diario Oficial за 03–09.12.2026 напрямую",
+    "Boletín Informativo DGI за ноябрь–декабрь 2026 (не найден)",
+    "AIN, URCDP, SENACLAFT — напрямую не просматривались",
+    "Прямые страницы BCU, BPS, MTSS и Intendencia de Montevideo"
+  ],
+  "notes": "Период 03–09.12.2026 частично пересекается с предыдущим отчётом (02–08.12.2026), т.к. предыдущий запуск состоялся в тот же день. Подтверждённых первоисточником изменений, значимых для SA, не найдено. Исключены как неприменимые: Decreto 290/026 (канаста BPS пенсионерам), Decreto 298/026 (IVA-освобождение для финалов CONMEBOL, по вторичному источнику опубл. 07.12.2026), Decreto 303/026 (IRPF в строительстве). Ley 20.531 (Rendición de Cuentas 2025) опубликована ранее периода. Отчёт описывает факты и не является юридическим заключением."
+}

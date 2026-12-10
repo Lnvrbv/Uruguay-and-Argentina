@@ -1,8 +1,8 @@
 {
   "last_run": "2026-12-09",
   "last_period": {
-    "start": "2026-12-02",
-    "end": "2026-12-08"
+    "start": "2026-12-03",
+    "end": "2026-12-09"
   },
   "acts": [
     {
@@ -26,6 +26,28 @@
       "status": "справочно, вне периода, касается банков и вкладчиков-резидентов",
       "last_mentioned": "2026-12-09",
       "url": "https://www.elobservador.com.uy/economia-y-empresas/aviso-riesgo-cambiario-el-bcu-fijo-la-norma-definitiva-quienes-ahorran-dolares-n6054860"
+    },
+    {
+      "id": "UY-DEC-302-2026",
+      "type": "Decreto",
+      "number": "302/026",
+      "title": "IRAE/IRNR: enajenaciones indirectas de activos situados en Uruguay (reglamenta arts. 644 y 658 Ley 20.446)",
+      "date": "2026-12-03",
+      "topic": "Налоги",
+      "status": "ручная проверка: первоисточник не получен; ждать резолюцию DGI о сроке уплаты по переходным операциям",
+      "last_mentioned": "2026-12-09",
+      "url": "https://www.gro.com.uy/single-post/ventas-indirectas-de-activos-uruguayos-qu%C3%A9-reglament%C3%B3-el-decreto-302-026-en-el-irae-y-el-irnr-y-c%C3%B3m"
+    },
+    {
+      "id": "UY-DGI-RES-2439-2026",
+      "type": "Resolución DGI",
+      "number": "2439/2026",
+      "title": "Dividendos pagados a entidades no residentes – procedimiento para no retener IRNR",
+      "date": "2026-10-29",
+      "topic": "Налоги",
+      "status": "справочно, вне периода; текст не читался",
+      "last_mentioned": "2026-12-09",
+      "url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/boletines/boletin-informativo-octubre-2026-n-641"
     }
   ],
   "bills": []
