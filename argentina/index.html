@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
-<title>Мониторинг права Аргентины</title>
+<title>Законодательство Аргентины</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
@@ -105,12 +105,13 @@ summary{cursor:pointer;font-size:13.5px;color:var(--acc);font-weight:600}
  .next{grid-column:1/-1;max-width:none}
  .count{margin-left:0;width:100%}
 }
+.dl{display:flex;align-items:center;gap:6px;font-size:13px}.dl input{flex:1;min-width:0}.dx{margin-top:8px}
 </style>
 </head>
 <body>
 <header class="hero"><div class="wrap">
- <h1>Что изменилось в праве Аргентины для вашей S.A.</h1>
- <p class="sub">Еженедельный обзор: налоги, валюта, корпоративное право, труд. Провинция Сальта, акционеры: нерезидент 95%, резидент 5%. Только факты, без юридических заключений.</p>
+ <h1>Актуальные изменения законодательства Аргентины</h1>
+ <p class="sub">Еженедельный обзор налогового, валютного, корпоративного и трудового законодательства, включая провинцию Сальта</p>
  <div class="kpis" id="kpis"></div>
 </div></header>
 
@@ -123,7 +124,7 @@ summary{cursor:pointer;font-size:13.5px;color:var(--acc);font-weight:600}
   <div class="fg"><div class="fl">Уровень</div><div class="chips" id="cLvl"></div></div>
   <div class="fg"><div class="fl">Период</div>
    <div class="chips" id="cPer"></div>
-   <div class="dates"><input type="date" id="from" aria-label="Период с"><input type="date" id="to" aria-label="Период по"></div>
+   <div class="dates"><label class="dl">С<input type="date" id="from" aria-label="Период с"></label><label class="dl">По<input type="date" id="to" aria-label="Период по"></label></div><label class="dl dx">Точная дата<input type="date" id="exact" aria-label="Точная дата"></label>
   </div>
   <div class="fg"><div class="fl">По какой дате</div>
    <select id="df"><option value="published">Дата публикации акта</option><option value="effective">Дата вступления в силу</option><option value="deadline">Срок исполнения</option></select></div>
@@ -241,7 +242,7 @@ function presetRow(){
   }
 }
 function syncControls(){
-  $('#from').value=S.from;$('#to').value=S.to;$('#df').value=S.df;$('#lang').value=S.lang;$('#q').value=S.q;
+  $('#from').value=S.from;$('#to').value=S.to;$('#exact').value=(S.from&&S.from===S.to)?S.from:'';$('#df').value=S.df;$('#lang').value=S.lang;$('#q').value=S.q;
 }
 function pills(shown){
   const P=[];
@@ -249,7 +250,7 @@ function pills(shown){
   S.cat.forEach(k=>P.push([CATS[k],()=>S.cat.delete(k)]));
   S.lvl.forEach(k=>P.push([LVLS[k],()=>S.lvl.delete(k)]));
   if(S.p!=='all'&&S.p!=='custom')P.push([PRESETS[S.p],()=>{S.p='all'}]);
-  if(S.from||S.to)P.push([`${S.from?fmt(S.from):'…'} – ${S.to?fmt(S.to):'…'}`,()=>{S.from='';S.to='';S.p='all'}]);
+  if(S.from||S.to)P.push([S.from&&S.from===S.to?fmt(S.from):`${S.from?fmt(S.from):'…'} – ${S.to?fmt(S.to):'…'}`,()=>{S.from='';S.to='';S.p='all'}]);
   if(S.q)P.push(['«'+S.q+'»',()=>{S.q=''}]);
   const el=$('#pills');el.innerHTML='';
   P.forEach(([t,fn])=>{const b=document.createElement('button');b.className='pill';b.innerHTML=esc(t)+'<b aria-label="Убрать">×</b>';b.onclick=()=>{fn();syncControls();render()};el.appendChild(b)});
@@ -344,6 +345,7 @@ function render(){
 
 /* ---------- события ---------- */
 document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{S.view=b.dataset.view;render()});
+$('#exact').onchange=e=>{S.from=S.to=e.target.value;S.p='custom';render()};
 $('#from').onchange=e=>{S.from=e.target.value;S.p='custom';render()};
 $('#to').onchange=e=>{S.to=e.target.value;S.p='custom';render()};
 $('#df').onchange=e=>{S.df=e.target.value;render()};
