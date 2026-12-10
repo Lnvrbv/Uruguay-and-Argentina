@@ -1,0 +1,172 @@
+{
+  "run_date": "2026-12-09",
+  "period": {
+    "start": "2026-12-03",
+    "end": "2026-12-09"
+  },
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 1
+  },
+  "findings": [
+    {
+      "id": "ARCA-RG-5932-2026",
+      "importance": "low",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "ARCA: возмещение IVA по экспорту через таможенные кредиты (RG 5932/2026 и RG 5933/2026)",
+      "title_es": "ARCA – IVA. Recupero por operaciones de exportación; Solicitud de Disposición de Créditos Aduaneros",
+      "act_ru": "Общие резолюции ARCA № 5932/2026 и № 5933/2026",
+      "act_es": "Resolución General ARCA 5932/2026 (RESOG-2026-5932-E-ARCA-ARCA) y Resolución General 5933/2026 (modifica RG 3962)",
+      "published": "09.12.2026 (Boletín Oficial, Primera Sección; подписаны 04.12.2026 по данным СМИ)",
+      "effective": "По вторичным источникам — механизм применяется с 11.01.2027; текст в Boletín Oficial напрямую прочитать не удалось",
+      "status_ru": "Опубликованы; полный текст требует сверки с Boletín Oficial",
+      "summary_ru": "Наличие актов подтверждено оглавлением Boletín Oficial от 09.12.2026: RG 5932/2026 (возмещение IVA по экспортным операциям) и RG 5933/2026 (заявка на распоряжение таможенными кредитами, изменяет RG 3962). По СМИ: экспортёры с уже одобренным возмещением IVA смогут перевести суммы на таможенный счёт и зачесть их в уплату IVA и перцепций IVA/Ganancias при импорте; таможенные пошлины не покрываются.",
+      "summary_es": "El índice del Boletín Oficial del 09/12/2026 publica la RG 5932/2026 (IVA, recupero por exportaciones) y la RG 5933/2026 (Solicitud de Disposición de Créditos Aduaneros). Según la prensa, los reintegros de IVA autorizados podrán aplicarse al pago de IVA y percepciones en importaciones definitivas desde el 11/01/2027.",
+      "quote_es": "",
+      "details_ru": "По вторичному источнику (El Cronista, 09.12.2026): MiPyME с действующим сертификатом — зачёт 100% с начала; остальные — 20% в 1–2 месяцы, 30% в 3–4, 40% с 5-го месяца; каждый кредит можно заявить один раз; заявка через сервис «Solicitud Disposición de Créditos Aduaneros» с clave fiscal и domicilio fiscal electrónico. Эти параметры не сверены с официальным текстом.",
+      "affects_ru": "Только если S.A. экспортирует и одновременно импортирует. Акционеров напрямую не затрагивает; на выплаты нерезиденту не влияет.",
+      "penalties_ru": "Не установлены (текст не прочитан).",
+      "actions_ru": "Если компания экспортёр — сверить полный текст RG 5932/5933 в Boletín Oficial и оценить использование механизма с 11.01.2027.",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351495/20261209",
+      "secondary_urls": [
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/351496/20261209",
+        "https://www.cronista.com/economia-politica/arca-reglamento-la-compensacion-del-iva-que-anuncio-caputo-para-los-exportadores-las-fechas-clave-y-el-paso-a-paso/",
+        "https://www.ellitoral.com/puerto-negocios/arca-procedimientotributario-recuperodeiva-exportacion-sectorexportador-comercioexterior-resoluciongeneral59322026-iva_0_wWNutVqFRI.html"
+      ],
+      "category": "tax",
+      "level_code": "federal",
+      "published_iso": "2026-12-09"
+    }
+  ],
+  "updates": [
+    {
+      "id": "FAL-2026",
+      "importance": "medium",
+      "topic": "Труд",
+      "level": "Федеральный",
+      "title_ru": "Fondo de Asistencia Laboral (FAL): режим действует с 01.12.2026 — первоисточники подтверждены (ранее в «ручной проверке»)",
+      "title_es": "Régimen de Fondos de Asistencia Laboral – Decreto 1228/2026; RG ARCA 5907/2026 y 5928/2026",
+      "act_ru": "Декрет 1228/2026 (изменяет Декрет 408/2026); общие резолюции ARCA 5907/2026, 5915/2026, 5928/2026",
+      "act_es": "Decreto 1228/2026 (DECTO-2026-1228-APN-PTE); Resoluciones Generales ARCA 5907/2026 y 5928/2026",
+      "published": "Декрет 1228/2026 — 20.10.2026; RG 5928/2026 — 25.11.2026; новость ARCA о RG 5907 — 01.10.2026",
+      "effective": "Режим FAL — с 01.12.2026 (ст. 2 Декрета 1228/2026); RG 5928 — с 25.11.2026",
+      "status_ru": "Действует; первый период начисления — декабрь 2026",
+      "summary_ru": "Декрет 1228/2026 перенёс вступление в силу режима FAL с 01.11.2026 на 01.12.2026 и увеличил минимальный период carencia с 6 до 12 месяцев. По ARCA (RG 5907/2026): ежемесячный взнос работодателя частного сектора — 2,5% для MiPyME и отдельных некоммерческих организаций, 1% для остальных; рассчитывается в системе «Declaración en línea»; нужно проверить ID FAL в «Simplificación Registral». RG 5928/2026 уточнила критерии MiPyME (действующий Certificado MiPyME).",
+      "summary_es": "El Decreto 1228/2026 prorrogó al 1° de diciembre de 2026 la entrada en vigencia del régimen FAL y fijó un período de carencia mínimo de doce meses. ARCA: contribución de 2,5% (MiPyME) o 1% (resto).",
+      "quote_es": "el período de carencia mínimo será de DOCE (12) períodos mensuales",
+      "details_ru": "Было: старт 01.11.2026, carencia 6 периодов. Стало: старт 01.12.2026, carencia 12 периодов. По вторичному источнику (Blog del Contador, 02–05.12.2026): с 14.12.2026 доступна проверка ID FAL; декларация и F.931 за декабрь 2026 с VEP FAL — по графику 11–13.01.2027 (официально не сверено).",
+      "affects_ru": "S.A. как работодатель частного сектора, если есть сотрудники. Ставка зависит от наличия сертификата MiPyME. Акционеров напрямую не затрагивает.",
+      "penalties_ru": "По ARCA: при неподаче декларации или неуплате — проценты и штрафы по Законам 11.683 и 17.250.",
+      "actions_ru": "Проверить статус работодателя и ID FAL в Simplificación Registral до подачи F.931 за декабрь 2026; уточнить применимую ставку (1% или 2,5%); сверить сроки января 2027 с официальным графиком ARCA.",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349294/20261020",
+      "secondary_urls": [
+        "https://servicioscf.afip.gob.ar/publico/sitio/contenido/novedad/ver.aspx?id=5937",
+        "https://www.colegio-escribanos.org.ar/noticias/2026_11_25-ARCA-Res-Gral-5928-26.pdf",
+        "https://blogdelcontador.com.ar/fondo-asistencia-laboral-arca-precisiones-empleadores/"
+      ],
+      "category": "labor",
+      "level_code": "federal",
+      "published_iso": "2026-10-20",
+      "effective_iso": "2026-12-01"
+    },
+    {
+      "id": "BCRA-A-8512",
+      "importance": "low",
+      "topic": "Валютное регулирование",
+      "level": "Федеральный",
+      "title_ru": "BCRA Com. «A» 8512: разбор — касается только притока средств для проектов RIGI (VPU)",
+      "title_es": "Comunicación \"A\" 8512 – Exterior y Cambios. Adecuaciones (puntos 14.4.3.1 y 14.4.3.2)",
+      "act_ru": "Коммюнике BCRA «A» 8512/2026 (CAMEX 1-1066)",
+      "act_es": "Comunicación \"A\" 8512/2026",
+      "published": "Датировано 26.11.2026; Boletín Oficial 30.11.2026",
+      "effective": "Прямо не указано",
+      "status_ru": "Действует; ранее сообщено без разбора",
+      "summary_ru": "Новые пп. 14.4.3.1–14.4.3.2 регулируют учёт валютных поступлений (взносы в капитал, финансовые займы) в пользу Vehículo de Proyecto Único по режиму RIGI, в т.ч. внесённых акционерами напрямую или косвенно. Условие — перевод на счёт VPU в Аргентине в течение 5 рабочих дней после продажи валюты на рынке и учёт как средств проекта RIGI. Переходные даты: 23.04.2026 и 19.11.2026.",
+      "summary_es": "Regula los ingresos de divisas a favor de un Vehículo de Proyecto Único (RIGI). No se refiere a pagos de dividendos, servicios, intereses ni importaciones.",
+      "quote_es": "dentro de los 5 (cinco) días hábiles de su liquidación en el mercado de cambios",
+      "details_ru": "Добавлены категории (d) и (e) — прямые/косвенные акционеры участников; переходное правило для средств, проданных до 19.11.2026.",
+      "affects_ru": "Только если S.A. является VPU по RIGI или её акционер финансирует такой проект. Для выплат дивидендов/прибыли нерезиденту изменений нет.",
+      "penalties_ru": "В акте не указаны.",
+      "actions_ru": "Действий не требуется, если компания не участвует в RIGI.",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130",
+      "secondary_urls": [],
+      "category": "fx",
+      "level_code": "federal",
+      "published_iso": "2026-11-30"
+    }
+  ],
+  "manual_check": [
+    {
+      "id": "BILL-LGS",
+      "topic": "Корпоративное право",
+      "level": "Федеральный (законопроект)",
+      "title_ru": "Законопроект новой Ley General de Sociedades (Expte. PE-193/26): смены стадии не обнаружено",
+      "summary_ru": "По странице дела в Senado: поступил 01.06.2026, направлен в Comisión de Legislación General 11.06.2026; последние сообщения Senado — информационные заседания комиссии 19 и 26.08.2026. Заключения (dictamen), порядка дня или голосования не найдено. Изменение за 03–09.12.2026 не подтверждено.",
+      "source_url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL",
+      "category": "corporate",
+      "level_code": "federal",
+      "published_iso": "2026-06-01"
+    },
+    {
+      "id": "PRESUPUESTO-2027",
+      "topic": "Налоги",
+      "level": "Федеральный (законопроект)",
+      "title_ru": "Бюджет 2027: одобрен Палатой депутатов 27.11.2026, передан в Senado",
+      "summary_ru": "По СМИ, налоговых изменений для компаний (Ganancias, IVA, Bienes Personales, налог на банковские операции) в обзорах не названо. Дата рассмотрения в Senado не найдена; текст на hcdn.gob.ar не проверялся.",
+      "secondary_urls": [
+        "https://radiotucuman.com.ar/nota/47174/super-jueves-en-el-congreso-el-senado-suspendio-las-paso-y-diputados-dio-media-sancion-al-presupuesto-2027-con-cambios-en-universidades"
+      ],
+      "category": "tax",
+      "level_code": "federal"
+    },
+    {
+      "id": "BO-DAILY-0304",
+      "topic": "Общее",
+      "level": "Федеральный",
+      "title_ru": "Выпуски Boletín Oficial за 03, 04 и 07.12.2026 напрямую не просмотрены",
+      "summary_ru": "Оглавления этих дней были недоступны (08.12 — праздник). Просмотрен только выпуск 09.12.2026. Возможны пропущенные акты.",
+      "source_url": "https://www.boletinoficial.gob.ar/",
+      "category": "other",
+      "level_code": "federal"
+    },
+    {
+      "id": "SALTA-GENERAL",
+      "topic": "Провинция Сальта",
+      "level": "Провинциальный",
+      "title_ru": "Сальта: новых актов DGR Salta и регистрационного органа за период не найдено",
+      "summary_ru": "Поиск и агрегаторы (Blog del Contador) не показали норм Сальты за декабрь 2026; последние найденные — RG DGR 10/2026 (08.09.2026, минимум SIRTAC). Сайты DGR Salta и Dirección de Personas Jurídicas напрямую не проверены.",
+      "category": "other",
+      "level_code": "provincial"
+    },
+    {
+      "id": "ARCA-SIRE-IVA",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: ARCA, режимы удержания/перцепции IVA в SIRE (с 01.12.2026)",
+      "summary_ru": "Без изменений с прошлого отчёта: номер резолюции не установлен.",
+      "category": "tax",
+      "level_code": "federal",
+      "effective_iso": "2026-12-01"
+    }
+  ],
+  "deadlines": [],
+  "resolutions": [],
+  "sources_checked": [
+    "Boletín Oficial — выпуск 09.12.2026 (оглавление) и отдельные акты (Декрет 1228/2026, Com. A 8512, RG 5931)",
+    "ARCA (новости FAL; RG 5928/2026)",
+    "BCRA (через Boletín Oficial и поиск)",
+    "Senado (дело PE-193/26, новости комиссии)",
+    "UIF (страница резолюций — новых за декабрь нет)",
+    "Поиск по DGR Salta (агрегаторы)"
+  ],
+  "sources_unavailable": [
+    "Boletín Oficial — оглавления 03, 04, 07.12.2026",
+    "Полные тексты RG 5932/2026 и RG 5933/2026 (ошибка сайта)",
+    "hcdn.gob.ar напрямую",
+    "Secretaría de Trabajo, SRT, CNV — отдельной проверки не было, в выпуске 09.12 актов нет",
+    "DGR Salta и Dirección de Personas Jurídicas Сальты (сайты напрямую)"
+  ],
+  "notes": "Исключены как нерелевантные: RG ARCA 5931/2026 (свободная зона Puerto Iguazú/Posadas), Com. BCRA «A» 8517 (облигации провинции Santa Cruz, по СМИ), Com. «A» 8513 (небанковские кредиторы), RG ARCA 5930/2026 (таможенные операторы, опубликована 30.11). Сроки из прошлого отчёта (18.12, 23.12, 30.12.2026) остаются в силе. Отчёт описывает подтверждённые факты и не является юридическим заключением."
+}

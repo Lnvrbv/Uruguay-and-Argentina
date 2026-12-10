@@ -1,14 +1,102 @@
 {
   "last_run": "2026-12-09",
-  "last_period": {"start": "2026-12-01", "end": "2026-12-08"},
+  "last_period": {
+    "start": "2026-12-03",
+    "end": "2026-12-09"
+  },
   "acts": [
-    {"id": "SMVM-RES-4-2026", "type": "Resolución", "number": "4/2026", "title": "Escala SMVM sep 2026 – abr 2027", "date": "2026-09-02", "topic": "Труд", "status": "vigente, шаг на 01.12.2026", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/346775/20260902"},
-    {"id": "ARCA-RG-5927-2026", "type": "Resolución General ARCA", "number": "5927/2026", "title": "Ley 27.826, Título III, art. 17 (снижение штрафов); сроки до 18.12.2026", "date": "2026-11-12", "topic": "Налоги", "status": "справочно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350245/20261112"},
-    {"id": "ARCA-RG-5920-2026", "type": "Resolución General ARCA", "number": "5920/2026", "title": "Продление срока рассрочки (RG 5858 и 5875) до 30.12.2026", "date": "2026-10-30", "topic": "Налоги", "status": "справочно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349883/20261030"},
-    {"id": "ARCA-RG-5847-2026", "type": "Resolución General ARCA", "number": "5847/2026", "title": "Налог на банковские дебеты/кредиты: срок 23.12.2026 для событий 16–22.12", "date": "2026-05-15", "topic": "Налоги", "status": "справочно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/341998/20260515"},
-    {"id": "BCRA-A-8512", "type": "Comunicación A BCRA", "number": "8512/2026", "title": "Exterior y Cambios (CAMEX 1-1066), замена пп. 14.4.3.1 и 14.4.3.2", "date": "2026-11-26", "topic": "Валютное регулирование", "status": "не разобрано подробно", "last_mentioned": "2026-12-08", "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130"}
+    {
+      "id": "SMVM-RES-4-2026",
+      "type": "Resolución",
+      "number": "4/2026",
+      "title": "Escala SMVM sep 2026 – abr 2027",
+      "date": "2026-09-02",
+      "topic": "Труд",
+      "status": "vigente, шаг на 01.12.2026",
+      "last_mentioned": "2026-12-08",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/346775/20260902"
+    },
+    {
+      "id": "ARCA-RG-5927-2026",
+      "type": "Resolución General ARCA",
+      "number": "5927/2026",
+      "title": "Ley 27.826, Título III, art. 17 (снижение штрафов); сроки до 18.12.2026",
+      "date": "2026-11-12",
+      "topic": "Налоги",
+      "status": "справочно",
+      "last_mentioned": "2026-12-08",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/350245/20261112"
+    },
+    {
+      "id": "ARCA-RG-5920-2026",
+      "type": "Resolución General ARCA",
+      "number": "5920/2026",
+      "title": "Продление срока рассрочки (RG 5858 и 5875) до 30.12.2026",
+      "date": "2026-10-30",
+      "topic": "Налоги",
+      "status": "справочно",
+      "last_mentioned": "2026-12-08",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349883/20261030"
+    },
+    {
+      "id": "ARCA-RG-5847-2026",
+      "type": "Resolución General ARCA",
+      "number": "5847/2026",
+      "title": "Налог на банковские дебеты/кредиты: срок 23.12.2026 для событий 16–22.12",
+      "date": "2026-05-15",
+      "topic": "Налоги",
+      "status": "справочно",
+      "last_mentioned": "2026-12-08",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/341998/20260515"
+    },
+    {
+      "id": "BCRA-A-8512",
+      "type": "Comunicación A BCRA",
+      "number": "8512/2026",
+      "title": "Exterior y Cambios (CAMEX 1-1066), замена пп. 14.4.3.1 и 14.4.3.2",
+      "date": "2026-11-26",
+      "topic": "Валютное регулирование",
+      "status": "разобрано: только RIGI/VPU",
+      "last_mentioned": "2026-12-09",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351048/20261130"
+    },
+    {
+      "id": "ARCA-RG-5932-2026",
+      "type": "Resolución General ARCA",
+      "number": "5932/2026 (и 5933/2026)",
+      "title": "Возмещение IVA по экспорту / таможенные кредиты",
+      "date": "2026-12-09",
+      "topic": "Налоги",
+      "status": "опубликована; по СМИ применяется с 11.01.2027",
+      "last_mentioned": "2026-12-09",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351495/20261209"
+    },
+    {
+      "id": "FAL-2026",
+      "type": "Decreto / RG ARCA",
+      "number": "Decreto 1228/2026; RG 5907, 5915, 5928/2026",
+      "title": "Fondo de Asistencia Laboral — старт 01.12.2026",
+      "date": "2026-10-20",
+      "topic": "Труд",
+      "status": "действует с 01.12.2026; первый период — декабрь 2026",
+      "last_mentioned": "2026-12-09",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349294/20261020"
+    }
   ],
   "bills": [
-    {"id": "BILL-LGS", "title": "Nueva Ley General de Sociedades (derogación Ley 19.550)", "stage": "внесён 29.05.2026; рассматривается в Senado; правки в августе 2026", "last_checked": "2026-12-08", "url": "https://www.senado.gob.ar/prensa/24005/noticias"}
+    {
+      "id": "BILL-LGS",
+      "title": "Nueva Ley General de Sociedades (derogación Ley 19.550)",
+      "stage": "комиссия (Legislación General, Senado): информационные заседания авг. 2026; dictamen нет",
+      "last_checked": "2026-12-09",
+      "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL"
+    },
+    {
+      "id": "BILL-PRESUPUESTO-2027",
+      "title": "Presupuesto 2027",
+      "stage": "одобрен Diputados 27.11.2026; в Senado",
+      "last_checked": "2026-12-09",
+      "url": "https://radiotucuman.com.ar/nota/47174/super-jueves-en-el-congreso-el-senado-suspendio-las-paso-y-diputados-dio-media-sancion-al-presupuesto-2027-con-cambios-en-universidades"
+    }
   ]
 }
