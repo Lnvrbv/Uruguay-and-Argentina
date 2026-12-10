@@ -105,7 +105,14 @@ summary{cursor:pointer;font-size:13.5px;color:var(--acc);font-weight:600}
  .next{grid-column:1/-1;max-width:none}
  .count{margin-left:0;width:100%}
 }
-.dl{display:flex;align-items:center;gap:6px;font-size:13px}.dl input{flex:1;min-width:0}.dx{margin-top:8px}
+.dlab{display:flex;align-items:center;gap:6px;font-size:13px}.dlab input{flex:1;min-width:0}.dx{margin-top:8px}
+
+.resbox{margin-top:10px;border:1px dashed var(--acc);border-radius:12px;padding:10px 14px;background:rgba(0,0,0,.02)}
+.resbox h4{margin:8px 0 4px}
+pre.doc{white-space:pre-wrap;word-wrap:break-word;font:14px/1.55 Georgia,"Times New Roman",serif;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:8px 0;max-width:80ch}
+.resbtn{font:600 13px Figtree,sans-serif;border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:999px;padding:6px 14px;margin:0 8px 6px 0;cursor:pointer}
+.resbtn:hover,.resbtn:focus-visible{background:var(--acc);color:#fff}
+.warn{font-size:13px;color:var(--mut);margin:6px 0}
 </style>
 </head>
 <body>
@@ -117,14 +124,14 @@ summary{cursor:pointer;font-size:13.5px;color:var(--acc);font-weight:600}
 
 <div class="wrap layout">
  <aside class="filters" id="filters" aria-label="Фильтры">
-  <div class="fg"><div class="fl">Раздел</div><div class="chips"><button class="tab" data-view="feed">Лента</button><button class="tab" data-view="deadlines">Сроки</button></div></div>
+  <div class="fg"><div class="fl">Раздел</div><div class="chips"><button class="tab" data-view="feed">Лента</button><button class="tab" data-view="deadlines">Сроки</button><button class="tab" data-view="resolutions">Проекты</button></div></div>
   <div class="fg"><div class="fl">Поиск</div><input id="q" type="search" placeholder="Название, акт, слово"></div>
   <div class="fg"><div class="fl">Важность</div><div class="chips" id="cImp"></div></div>
   <div class="fg"><div class="fl">Категория</div><div class="chips" id="cCat"></div></div>
   <div class="fg"><div class="fl">Уровень</div><div class="chips" id="cLvl"></div></div>
   <div class="fg"><div class="fl">Период</div>
    <div class="chips" id="cPer"></div>
-   <div class="dates"><label class="dl">С<input type="date" id="from" aria-label="Период с"></label><label class="dl">По<input type="date" id="to" aria-label="Период по"></label></div><label class="dl dx">Точная дата<input type="date" id="exact" aria-label="Точная дата"></label>
+   <div class="dates"><label class="dlab">С<input type="date" id="from" aria-label="Период с"></label><label class="dlab">По<input type="date" id="to" aria-label="Период по"></label></div><label class="dlab dx">Точная дата<input type="date" id="exact" aria-label="Точная дата"></label>
   </div>
   <div class="fg"><div class="fl">По какой дате</div>
    <select id="df"><option value="published">Дата публикации акта</option><option value="effective">Дата вступления в силу</option><option value="deadline">Срок исполнения</option></select></div>
@@ -190,6 +197,7 @@ async function load(){
   }catch(e){$('#out').innerHTML='<div class="empty">Не удалось загрузить список отчётов (reports/index.json). Обновите страницу позже.</div>';return}
   const seen=new Set();
   for(const r of REPORTS){
+    for(const x of (r.resolutions||[]))RESOLUTIONS.push({...x,_r:r});
     for(const [key,kind] of [['findings','finding'],['updates','update'],['manual_check','manual']]){
       for(const f of (r[key]||[])){
         ITEMS.push({...f,_kind:kind,_r:r,_imp:kind==='manual'?'manual':(f.importance||'low')});
@@ -271,6 +279,41 @@ function kpis(){
   const nd=$('#nextdl');if(nd)nd.onclick=()=>{S.view='deadlines';render();window.scrollTo({top:0,behavior:'smooth'})};
 }
 
+
+/* ---------- проекты резолюций ---------- */
+let RESOLUTIONS=[];
+const resFor=f=>f.id?RESOLUTIONS.filter(x=>x.finding_id===f.id):[];
+function resBlock(x){
+  return `<div class="resbox" data-rid="${esc(x.id)}">
+   <h4>${esc(x.title_ru||x.doc_ru||'Проект резолюции')}</h4>
+   <p class="warn">Проект по образцу компании, не готовый документ. ${x.organ_ru?'Орган: '+esc(x.organ_ru)+'. ':''}Перед подписанием проверьте текст и заполните пропуски (____) у юриста или нотариуса.</p>
+   ${x.why_ru?`<p>${esc(x.why_ru)}</p>`:''}
+   ${(x.fill_ru||[]).length?`<p><b>Что заполнить:</b> ${x.fill_ru.map(esc).join('; ')}</p>`:''}
+   <pre class="doc">${esc(x.body_es)}</pre>
+   <button class="resbtn" data-act="copy">Скопировать текст</button><button class="resbtn" data-act="doc">Скачать .doc</button>
+  </div>`;
+}
+function bindRes(root){
+  root.querySelectorAll('.resbox').forEach(b=>{
+    const x=RESOLUTIONS.find(r=>r.id===b.dataset.rid);if(!x)return;
+    b.querySelector('[data-act=copy]').onclick=async e=>{
+      try{await navigator.clipboard.writeText(x.body_es);e.target.textContent='Скопировано'}catch(_){e.target.textContent='Не удалось, выделите текст вручную'}
+      setTimeout(()=>{e.target.textContent='Скопировать текст'},2200)};
+    b.querySelector('[data-act=doc]').onclick=()=>{
+      const html='<html><head><meta charset="utf-8"></head><body style="font-family:Times New Roman;font-size:12pt">'+esc(x.body_es).split(/\n/).map(l=>'<p style="margin:0 0 8pt">'+(l||'&nbsp;')+'</p>').join('')+'</body></html>';
+      const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+html],{type:'application/msword'}));
+      a.download=(x.id||'proyecto').replace(/[^\w.-]+/g,'_')+'.doc';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+  });
+}
+function renderResolutions(){
+  const list=RESOLUTIONS.filter(x=>!S.q||JSON.stringify(x).toLowerCase().includes(S.q.toLowerCase()));
+  pills(list.length?`Проектов: ${list.length}`:'Проектов нет');
+  if(!list.length){$('#out').innerHTML='<div class="empty">Проектов резолюций пока нет. Они появляются, когда найденное изменение требует решения собрания или директората.</div>';return}
+  $('#out').innerHTML=list.map(x=>`<section><h2 class="rep">${esc(x.title_ru||x.doc_ru||'')} <span>${x._r.period?.end?'отчёт до '+fmt(x._r.period.end):''}</span></h2>${resBlock(x)}</section>`).join('')
+   +'<p class="note">Проекты составлены по образцам актов компании. Это не юридическое заключение.</p>';
+  bindRes($('#out'));
+}
+
 /* ---------- карточки ---------- */
 function card(f){
   const ru=S.lang!=='es',es=S.lang!=='ru';
@@ -297,6 +340,7 @@ function card(f){
    <div class="cols ${ru&&es?'':'one'}">${ru?colRu:''}${es?colEs:''}</div>
    ${more.length?`<details><summary>Подробнее</summary><div class="more">${more.map(([h,t])=>`<h4>${esc(h)}</h4><p>${esc(t)}</p>`).join('')}</div></details>`:''}
    ${(f.source_url||(f.secondary_urls||[]).length)?`<div class="srcs">${f.source_url?`<p><b>Первоисточник:</b> ${link(f.source_url)}</p>`:''}${(f.secondary_urls||[]).length?`<p><b>Вторичные источники:</b><br>${f.secondary_urls.map(link).join('<br>')}</p>`:''}</div>`:''}
+  ${resFor(f).length?`<details class="resdet"><summary>Проект резолюции (${resFor(f).length})</summary>${resFor(f).map(resBlock).join('')}</details>`:''}
   </article>`;
 }
 function renderFeed(){
@@ -339,7 +383,8 @@ function render(){
   chipRow('#cImp',IMPS,S.imp,'imp');chipRow('#cCat',CATS,S.cat,'cat');chipRow('#cLvl',LVLS,S.lvl,'lvl');presetRow();
   document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===S.view));
   kpis();
-  S.view==='deadlines'?renderDeadlines():renderFeed();
+  S.view==='deadlines'?renderDeadlines():S.view==='resolutions'?renderResolutions():renderFeed();
+  if(S.view==='feed')bindRes($('#out'));
   toHash();
 }
 
