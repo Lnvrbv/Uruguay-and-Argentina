@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-13",
   "last_period": {
-    "start": "2026-12-03",
-    "end": "2026-12-09"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "acts": [
     {
@@ -48,7 +48,76 @@
       "status": "справочно, вне периода; текст не читался",
       "last_mentioned": "2026-12-09",
       "url": "https://www.gub.uy/direccion-general-impositiva/comunicacion/boletines/boletin-informativo-octubre-2026-n-641"
+    },
+    {
+      "id": "UY-LEY-20557-2026",
+      "type": "Ley",
+      "number": "20.557",
+      "title": "Часы для посещения школьных мероприятий детей",
+      "date": "2026-12-10",
+      "topic": "Труд",
+      "status": "принят; текст, дата публикации и вступления в силу не проверены; ждать регламентацию (90 дней по тексту проекта)",
+      "last_mentioned": "2026-12-13",
+      "url": "https://medios.presidencia.gub.uy/legal/2026/leyes/12/cons_min_449.pdf"
+    },
+    {
+      "id": "UY-LEY-20558-2026",
+      "type": "Ley",
+      "number": "20.558",
+      "title": "Налог с таможенной стоимости экспорта в пользу LATU",
+      "date": "2026-12-10",
+      "topic": "Налоги",
+      "status": "принят; текст не прочитан",
+      "last_mentioned": "2026-12-13",
+      "url": "https://medios.presidencia.gub.uy/legal/2026/leyes/12/cons_min_453.pdf"
+    },
+    {
+      "id": "UY-DGI-RES-2716-2026",
+      "type": "Resolución DGI",
+      "number": "2716/2026",
+      "title": "Календарь сроков DGI на 2027 год",
+      "date": "2026-12-09",
+      "topic": "Налоги",
+      "status": "ручная проверка: только вторичные источники (D.O. 32.060 от 11.12.2026)",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.asystax.com.uy/post/vencimientos-dgi-2027-ya-est%C3%A1-publicado-el-cuadro-oficial"
+    },
+    {
+      "id": "UY-DEC-238-2026",
+      "type": "Decreto",
+      "number": "238/026",
+      "title": "Ограничения расчётов наличными; fecha cierta для прежних платежей",
+      "date": "2026-10-01",
+      "topic": "Комплаенс",
+      "status": "действует; срок до 31.12.2026",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.impo.com.uy/bases/decretos/238-2026"
+    },
+    {
+      "id": "UY-DEC-113-2026",
+      "type": "Decreto",
+      "number": "113/026",
+      "title": "Сроки выплаты aguinaldo 2026",
+      "date": "2026-05-29",
+      "topic": "Труд",
+      "status": "действует; срок 20.12.2026",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/gobierno-decreto-pago-aguinaldo-para-sector-privado"
     }
   ],
-  "bills": []
+  "bills": [
+    {
+      "id": "UY-BILL-COMPETITIVIDAD",
+      "type": "Proyecto de ley",
+      "number": "asunto 166264",
+      "title": "Competitividad y Reducción del Costo de Vida",
+      "date": "2026-06-18",
+      "topic": "Корпоративное право / прочее",
+      "status": "Diputados одобрили с изменениями 08.12.2026 (по СМИ); возвращается в Сенат",
+      "stage": "одобрен одной палатой; изменён второй палатой, возвращается в первую",
+      "last_checked": "2026-12-13",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.gub.uy/presidencia/politicas-y-gestion/proyecto-ley-competitividad-reduccion-del-costo-vida"
+    }
+  ]
 }

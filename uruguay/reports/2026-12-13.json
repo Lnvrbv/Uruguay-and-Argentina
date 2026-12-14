@@ -1,0 +1,174 @@
+{
+ "run_date": "2026-12-13",
+ "period": {
+  "start": "2026-12-07",
+  "end": "2026-12-13"
+ },
+ "no_changes": false,
+ "counts": {
+  "high": 0,
+  "medium": 1,
+  "low": 1
+ },
+ "findings": [
+  {
+   "id": "UY-LEY-20557-2026",
+   "importance": "medium",
+   "topic": "Труд",
+   "category": "labor",
+   "level": "Национальный",
+   "level_code": "national",
+   "title_ru": "Ley 20.557: работник-родитель или ответственный за ребёнка вправе отлучаться с работы на школьные мероприятия (по тексту проекта — до 8 оплачиваемых часов в год)",
+   "title_es": "Ley N° 20.557 – autorización a trabajadores padres o responsables para ausentarse a efectos de asistir a eventos en centros de educación formal",
+   "act_ru": "Закон № 20.557",
+   "act_es": "Ley N° 20.557",
+   "published": "Дата закона 10.12.2026 (перечень Presidencia); дата публикации в Diario Oficial не установлена",
+   "effective": "Не установлена: официальный текст закона в этом запуске прочитать не удалось",
+   "status_ru": "Принят и значится в официальном перечне Presidencia с датой 10.12.2026; по тексту проекта подлежит регламентации в течение 90 дней (декрет не найден)",
+   "summary_ru": "Официально подтверждены номер, дата и предмет закона. Условия ниже взяты из текста законопроекта в пересказе вторичных источников, а не из опубликованного закона: до 8 часов в год, работники частного и публичного сектора, дети на уровнях inicial, primaria и media básica; часы оплачиваются и считаются отработанными.",
+   "summary_es": "Ley promulgada el 10/12/2026 según el listado de Presidencia. Según el texto del proyecto citado por fuentes secundarias: hasta 8 horas anuales sin descuento del salario, con aviso previo y constancia del centro educativo.",
+   "quote_es": "…a efectos de asistir a eventos en los Centros educativos de la educación formal.",
+   "details_ru": "Было: такого общего права не было названо в источниках → стало (по тексту проекта, требует сверки): уведомить работодателя не менее чем за 2 дня (один источник пишет «2 рабочих дня»); представить справку учебного заведения в течение 5 рабочих дней после мероприятия; более благоприятные условия по нормам, соглашениям или обычаю сохраняются; регламентация — в течение 90 дней после промульгации. По одному источнику (юрфирма) часы делятся, не более 4 в день, и квота не умножается на число детей. Палата представителей одобрила проект 01.12.2026.",
+   "affects_ru": "Применимо, если у SA есть наёмные работники в Уругвае. Если сотрудников нет — практических обязанностей не возникает. Гражданство и резидентство акционера значения не имеют.",
+   "penalties_ru": "Специальные санкции в просмотренных источниках не названы; официальный текст не прочитан.",
+   "actions_ru": "Прочитать официальный текст и дату вступления в силу; подготовить порядок приёма уведомлений и справок; не удерживать оплату за эти часы после вступления в силу; следить за декретом о регламентации.",
+   "source_url": "https://medios.presidencia.gub.uy/legal/2026/leyes/12/cons_min_449.pdf",
+   "secondary_urls": [
+    "https://www.gub.uy/presidencia/institucional/normativa",
+    "https://www.eltelegrafo.com/2026/12/empresas-y-derecho-novedad-licencia-especial-por-actividades-educativas/",
+    "https://www.telenoche.com.uy/nacionales/es-ley-trabajadores-tendran-ocho-horas-remuneradas-al-ano-ir-eventos-educativos-sus-hijos-n5408014",
+    "https://estudiodiazaraujoyco.com.uy/licencia-actividades-escolares-ocho-horas-uruguay/"
+   ]
+  },
+  {
+   "id": "UY-LEY-20558-2026",
+   "importance": "low",
+   "topic": "Налоги",
+   "category": "tax",
+   "level": "Национальный",
+   "level_code": "national",
+   "title_ru": "Ley 20.558: о распределении налога от таможенной стоимости экспорта в пользу технологической лаборатории LATU",
+   "title_es": "Ley N° 20.558 – Se destina un impuesto del Valor de Aduana de Exportación, para el Laboratorio Tecnológico del Uruguay",
+   "act_ru": "Закон № 20.558",
+   "act_es": "Ley N° 20.558",
+   "published": "Дата закона 10.12.2026 (перечень Presidencia); дата публикации в Diario Oficial не установлена",
+   "effective": "Не установлена: текст закона не прочитан",
+   "status_ru": "Значится в официальном перечне Presidencia с датой 10.12.2026",
+   "summary_ru": "По названию и описанию в официальном перечне закон касается налога, исчисляемого от таможенной стоимости экспорта и направляемого LATU; для экспорта рыбной продукции указано отдельное назначение. Ставка, плательщики и изменения по сравнению с прежним порядком не установлены.",
+   "summary_es": "Ley del 10/12/2026 sobre el destino de un impuesto sobre el valor en aduana de las exportaciones, a favor del LATU. Texto no leído.",
+   "quote_es": "Se destina un impuesto del Valor de Aduana de Exportación, para el Laboratorio Tecnológico del Uruguay.",
+   "details_ru": "Что было → стало: не установлено. Для справки: по сообщению LATU от 09.01.2026, ст. 167 Ley 20.446 ранее снизила ставку для нетрадиционного экспорта с 2,5 ‰ до 2,0 ‰; меняет ли Ley 20.558 ставку — неизвестно.",
+   "affects_ru": "Только если SA экспортирует товары. Для компании без экспорта значения не имеет.",
+   "penalties_ru": "Не установлены (текст не прочитан).",
+   "actions_ru": "Если компания экспортирует товары — проверить текст закона и ставку с таможенным брокером или бухгалтером.",
+   "source_url": "https://medios.presidencia.gub.uy/legal/2026/leyes/12/cons_min_453.pdf",
+   "secondary_urls": [
+    "https://www.gub.uy/presidencia/institucional/normativa",
+    "https://www.latu.org.uy/noticias/ley-de-presupuesto-cambio-en-el-impuestoa-exportaciones-no-tradicionales"
+   ]
+  }
+ ],
+ "updates": [],
+ "manual_check": [
+  {
+   "id": "UY-DGI-RES-2716-2026",
+   "topic": "Налоги",
+   "category": "tax",
+   "level": "Национальный",
+   "level_code": "national",
+   "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: Resolución DGI 2716/2026 — календарь налоговых сроков на 2027 год",
+   "title_es": "Resolución DGI N° 2716/2026 – cuadros de vencimientos enero–diciembre 2027",
+   "published": "11.12.2026, Diario Oficial № 32.060 (по двум вторичным публикациям одного автора)",
+   "published_iso": "2026-12-11",
+   "summary_ru": "По вторичным источникам, резолюция от 09.12.2026 устанавливает сроки DGI на 2027 год. Названные даты: январь 2027 — CEDE и крупные налогоплательщики 22.01, NO CEDE 26.01; Impuesto al Patrimonio — балансовый платёж 13.05.2027, декларация 14.05.2027, авансы 22.09, 21.10 и 22.12.2027. Для нерезидентных структур без постоянного представительства (это может касаться акционера, а не самой SA): декларация и уплата IRNR и Impuesto al Patrimonio за год, закрытый 31.12.2026, — 14.05.2027; квартальные авансы отдельных структур по ст. 21 bis и 21 ter Decreto 149/007 — 22.01, 22.04, 22.07, 22.10.2027. Конкретные даты для SA зависят от её группы у DGI и даты закрытия года. На сайте DGI сводный календарь, по источникам, ещё не размещён.",
+   "source_url": "",
+   "secondary_urls": [
+    "https://www.asystax.com.uy/post/vencimientos-dgi-2027-ya-est%C3%A1-publicado-el-cuadro-oficial",
+    "https://www.gro.com.uy/single-post/calendario-dgi-2027-las-fechas-que-el-cuadro-general-no-muestra"
+   ]
+  },
+  {
+   "id": "UY-BILL-COMPETITIVIDAD",
+   "topic": "Законопроект: корпоративное право и прочее",
+   "category": "corporate",
+   "level": "Национальный (законопроект)",
+   "level_code": "national",
+   "title_ru": "⚠ Требуется ручная проверка стадии: законопроект о конкурентоспособности и снижении стоимости жизни — одобрен Палатой представителей с изменениями и возвращается в Сенат (по СМИ)",
+   "title_es": "Proyecto de Ley de Competitividad y Reducción del Costo de Vida (asunto 166264)",
+   "summary_ru": "Внесён Исполнительной властью 18.06.2026; Сенат одобрил в августе; 08.12.2026 Палата представителей одобрила его в общем (96 голосов) с изменениями по тексту, поэтому он возвращается в Сенат. Законом не является. Официальное подтверждение декабрьского голосования получить не удалось. Возможно значимое для SA (по разбору первоначального проекта от 30.06.2026, текст мог измениться): ст. 336 Ley 16.060 — возможность заменить книги протоколов собраний электронными и подписывать их любой электронной подписью; единый реестр представителей (RUAR), куда автоматически попадают назначения директоров и представителей; отчётность, поданная в Central de Balances, не должна запрашиваться госорганами повторно.",
+   "source_url": "https://www.gub.uy/presidencia/politicas-y-gestion/proyecto-ley-competitividad-reduccion-del-costo-vida",
+   "secondary_urls": [
+    "https://www.telenoche.com.uy/nacionales/la-camara-diputados-aprobo-modificaciones-el-proyecto-competitividad-y-reduccion-del-costo-vida-n5408358",
+    "https://www.elobservador.com.uy/nacional/diputados-aprobo-la-ley-competitividad-votos-todos-los-partidos-menos-identidad-soberana-n6066586",
+    "https://www.guyer.com.uy/upcms/files/PDF/informe-inicial-proyecto-ley-competitividad-guyer-y-regules.pdf"
+   ]
+  },
+  {
+   "id": "UY-DEC-238-2026",
+   "topic": "Расчёты наличными",
+   "category": "compliance",
+   "level": "Национальный",
+   "level_code": "national",
+   "title_ru": "Справочно (вне периода, ранее не сообщалось): Decreto 238/026 — прежние наличные платежи сверх лимитов должны получить «достоверную дату» до 31.12.2026",
+   "title_es": "Decreto N° 238/026 – restricciones al uso de efectivo (arts. 35, 35 bis y 38 de la Ley 19.210)",
+   "published": "08.10.2026 (Diario Oficial); промульгирован 01.10.2026",
+   "published_iso": "2026-10-08",
+   "deadline_iso": "2026-12-30",
+   "summary_ru": "Платежи, сделанные до 20.04.2026 и превышающие лимиты ст. 1, должны приобрести fecha cierta «antes del 31 de diciembre de 2026», если дату платежа иначе нельзя доказать (ст. 7, там же исключения). Режим охватывает и взносы в капитал, выплаты прибыли и выкуп долей коммерческих обществ. Лимит наличных: до 200 000 UI (или 5% стоимости операции, если это не более 450 000 UI). Штраф по ст. 9 — 25% суммы, оплаченной недопустимым способом, минимум 1 000 UI (10 000 UI при повторности), солидарно для плательщика и получателя; регистры не вносят такие операции окончательно. Если таких наличных платежей у компании не было, действий по этому сроку не требуется.",
+   "source_url": "https://www.impo.com.uy/bases/decretos/238-2026",
+   "secondary_urls": [
+    "https://www.gro.com.uy/single-post/efectivo-y-fecha-cierta-el-31-de-diciembre-vence-el-plazo-del-decreto-238-026-para-las-operaciones"
+   ]
+  },
+  {
+   "id": "UY-DEC-113-2026",
+   "topic": "Труд",
+   "category": "labor",
+   "level": "Национальный",
+   "level_code": "national",
+   "title_ru": "Справочно (вне периода): вторая часть aguinaldo за 2026 год в частном секторе выплачивается до 20.12.2026",
+   "title_es": "Decreto N° 113/026 – fechas de pago del sueldo anual complementario 2026",
+   "published": "Декрет датирован 29.05.2026; сообщение MTSS от 16.06.2026",
+   "deadline_iso": "2026-12-20",
+   "summary_ru": "По сообщению MTSS, сумма aguinaldo, начисленная с 01.06 по 30.11.2026, выплачивается «hasta el 20 de diciembre del 2026» (это воскресенье). Касается SA, только если у неё есть наёмные работники.",
+   "source_url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/gobierno-decreto-pago-aguinaldo-para-sector-privado",
+   "secondary_urls": [
+    "https://www.canal12.com.uy/aguinaldo-diciembre-2026/"
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "date_iso": "2026-12-20",
+   "title_ru": "Выплата второй части aguinaldo за 2026 год работникам частного сектора (Decreto 113/026)",
+   "category": "labor",
+   "level_code": "national",
+   "source_url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/comunicacion/noticias/gobierno-decreto-pago-aguinaldo-para-sector-privado"
+  },
+  {
+   "date_iso": "2026-12-30",
+   "title_ru": "Decreto 238/026: придать fecha cierta наличным платежам сверх лимитов, сделанным до 20.04.2026 (по тексту — «antes del 31 de diciembre»)",
+   "category": "compliance",
+   "level_code": "national",
+   "source_url": "https://www.impo.com.uy/bases/decretos/238-2026"
+  }
+ ],
+ "resolutions": [],
+ "sources_checked": [
+  "Presidencia — перечень нормативных актов (только 2 страницы списка)",
+  "DGI — общий календарь 2026 (gub.uy)",
+  "BPS — Novedades para Empresas",
+  "MTSS — сообщение об aguinaldo и страница Decreto 113/026",
+  "IMPO — Decreto 238/026",
+  "Presidencia — страница законопроекта о конкурентоспособности",
+  "BCU, AIN, URCDP, SENACLAFT, Intendencia de Montevideo — только через поиск (Montevideo: одна страница о Contribución Inmobiliaria)"
+ ],
+ "sources_unavailable": [
+  "IMPO / Diario Oficial: ежедневные выпуски за 07–13.12.2026 (доступ не подтверждён)",
+  "Parlamento: карточки законопроектов 166264 и 172539, Repartido 735",
+  "Официальный текст Ley 20.557 (PDF Presidencia не открылся); Ley 20.558 не прочитана",
+  "Resolución DGI 2716/2026 на официальном сайте",
+  "BCU, AIN, URCDP — прямые страницы не просматривались"
+ ],
+ "notes": "Покрытие неполное: выпуски Diario Oficial напрямую не просмотрены, поэтому отсутствие других изменений не гарантировано. Без новых событий: Decreto 302/026 (первоисточник по-прежнему не получен, резолюция DGI о сроке переходной уплаты не найдена) и Resolución DGI 2439/2026. Дополнительно: по странице Intendencia de Montevideo, добровольная подписка на оплату Contribución Inmobiliaria 2027 в 12 платежей открыта до 15.12.2026 (применимость к компаниям на странице не уточнена). Отчёт описывает факты и не является юридическим заключением."
+}
