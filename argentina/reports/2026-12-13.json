@@ -1,0 +1,180 @@
+{
+  "run_date": "2026-12-13",
+  "period": {
+    "start": "2026-12-07",
+    "end": "2026-12-13"
+  },
+  "counts": {
+    "high": 0,
+    "medium": 1,
+    "low": 1
+  },
+  "findings": [
+    {
+      "id": "ARCA-RG-5934-2026",
+      "importance": "medium",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "ARCA перенесла на 23.12.2026 декабрьские сроки, приходившиеся на 24 и 29 декабря (в т.ч. IVA)",
+      "title_es": "ARCA – Adecuación de vencimientos correspondientes al mes de diciembre de 2026",
+      "act_ru": "Общая резолюция ARCA № 5934/2026",
+      "act_es": "Resolución General ARCA 5934/2026",
+      "published": "11.12.2026 (Boletín Oficial; подписана 09.12.2026)",
+      "effective": "11.12.2026 (день публикации, ст. 2)",
+      "status_ru": "Опубликована, действует",
+      "summary_ru": "Обязательства, изначально назначенные на 24 и 29 декабря 2026, нужно исполнить 23.12.2026. Для обычной S.A. главное — IVA (общий режим): декларация и уплата за ноябрь 2026 при CUIT, оканчивающемся на 8 или 9.",
+      "summary_es": "Los vencimientos fijados para el 24 y el 29 de diciembre de 2026 pasan al 23 de diciembre de 2026. Para una S.A. común: IVA, período noviembre 2026, CUIT terminados en 8 y 9.",
+      "quote_es": "fijados originalmente para los días 24 y 29 de diciembre",
+      "details_ru": "Было: 24 и 29.12.2026 (в тексте не расписано, какое обязательство на какую из двух дат). Стало: 23.12.2026. Перечень: IVA общий режим за ноябрь 2026 (CUIT 8, 9); отсроченный IVA микро- и малых предприятий за сентябрь 2026 (CUIT 8, 9); IVA сельхоздеятельности (CUIT 8, 9); внутренние налоги и дополнительный налог на сигареты за операции 11–20.12; второй аванс декабря по налогу на топливо и CO2. Остальной календарь этим актом не меняется.",
+      "affects_ru": "S.A. — плательщик IVA с CUIT на 8 или 9 (или занятая в перечисленных отраслях). Состав акционеров значения не имеет; на выплаты нерезиденту акт не влияет.",
+      "penalties_ru": "Сам акт санкций не устанавливает. Пропуск срока влечёт общие последствия по Ley 11.683 (проценты, штрафы).",
+      "actions_ru": "Проверить окончание CUIT и платёжный календарь; подготовить декларацию и средства к 23.12.2026. В этот же день уже был срок по налогу на банковские дебеты и кредиты (RG 5847/2026).",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211",
+      "secondary_urls": [
+        "https://cpcef.org.ar/rg-5934-2026-arca-adelanta-vencimientos-impositivos-de-diciembre-de-2026/",
+        "https://kpmg.com/ar/es/tendencias/novedades-tax/2026/12/novedades-de-impuestos-y-legales0.html"
+      ],
+      "category": "tax",
+      "level_code": "federal",
+      "published_iso": "2026-12-11",
+      "effective_iso": "2026-12-11",
+      "deadline_iso": "2026-12-23"
+    },
+    {
+      "id": "LEY-27833",
+      "importance": "low",
+      "topic": "Валютное регулирование",
+      "level": "Федеральный",
+      "title_ru": "Промульгирована реформа Устава Центробанка (Carta Orgánica BCRA) — Ley 27.833",
+      "title_es": "Ley 27.833 (reforma de la Carta Orgánica del BCRA) – Decreto 1446/2026 de promulgación",
+      "act_ru": "Закон 27.833; декрет о промульгации 1446/2026",
+      "act_es": "Ley 27.833; Decreto 1446/2026",
+      "published": "09.12.2026 (Boletín Oficial; декрет подписан 08.12.2026, закон принят 26.11.2026)",
+      "effective": "Первоисточником не подтверждено; по СМИ — 18.12.2026",
+      "status_ru": "Промульгирован и опубликован",
+      "summary_ru": "Подтверждён факт промульгации. Текст закона напрямую не читался; по СМИ он касается целей BCRA, запрета кредитовать казну и провинции, назначения директоров и аудита. О новых обязанностях компаний или изменениях доступа к валютному рынку СМИ не сообщают.",
+      "summary_es": "Promulgación de la Ley 27.833. Según la prensa, reforma la Carta Orgánica del BCRA; no se informan cambios directos en el régimen de acceso al mercado de cambios. El texto de la ley no fue revisado.",
+      "quote_es": "Promúlgase la Ley N° 27.833.",
+      "details_ru": "По СМИ: запрет кредитов BCRA казне, провинциям и муниципалитетам; полномочия регулировать валютный рынок сохраняются. Эти положения не сверены с официальным текстом.",
+      "affects_ru": "Прямых обязанностей для S.A. и ограничений на выплаты акционеру-нерезиденту не выявлено (по вторичным источникам).",
+      "penalties_ru": "Для компаний не выявлены.",
+      "actions_ru": "Действий не требуется; следить за возможными подзаконными актами BCRA.",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351466/20261209",
+      "secondary_urls": [
+        "https://www.perfil.com/economia/el-gobierno-promulgo-la-nueva-carta-organica-del-bcra-y-puso-limites-al-financiamiento-del-deficit-ajrFA9q7Sy5a",
+        "https://www.miperiodico.com.ar/2026/12/09/reforma-del-banco-central-ley-27833/"
+      ],
+      "category": "fx",
+      "level_code": "federal",
+      "published_iso": "2026-12-09"
+    }
+  ],
+  "updates": [],
+  "manual_check": [
+    {
+      "id": "GANANCIAS-ESCALA-2027",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: новая шкала налога на прибыль компаний для финансовых лет с 01.01.2027",
+      "summary_ru": "По двум СМИ (04.12.2026, до начала периода; в прошлый отчёт не попало): для ejercicios с 01.01.2027 — 25% до ARS 177 751 748,19; ARS 44 437 937,05 + 30% сверх этой суммы до ARS 1 777 517 481,93; далее ARS 524 367 657,17 + 35% сверх. Там же — Bienes Personales за 2026: необлагаемый минимум ARS 512 200 873,06. Номер акта ARCA и официальная публикация не найдены, суммы не сверены.",
+      "secondary_urls": [
+        "https://www.losandes.com.ar/economia/arca-publico-nuevos-valores-y-escalas-bienes-personales-y-ganancias-empresas-cuales-son-los-monto-n6016731",
+        "https://www.elsol.com.ar/el-pais/arca-actualizo-los-montos-de-bienes-personales-y-ganancias-para-empresas/"
+      ],
+      "category": "tax",
+      "level_code": "federal"
+    },
+    {
+      "id": "SALTA-DGR-RG-12-2026",
+      "topic": "Провинция Сальта",
+      "level": "Провинциальный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: Сальта: летняя административная налоговая feria 1–31.01.2027 (DGR RG 12/2026)",
+      "summary_ru": "По обзору KPMG: RG DGR Salta 12/2026, опубликована 03.12.2026 (до начала периода, ранее не сообщалась): с 1 по 31 января 2027 приостанавливаются процессуальные сроки, кроме процедур clausura и decomiso (ст. 51–67 Código Fiscal). Официальный текст не найден. Из описания не следует перенос сроков уплаты.",
+      "secondary_urls": [
+        "https://kpmg.com/ar/es/tendencias/novedades-tax/2026/12/novedades-de-impuestos-y-legales0.html"
+      ],
+      "category": "tax",
+      "level_code": "provincial",
+      "published_iso": "2026-12-03",
+      "effective_iso": "2027-01-01"
+    },
+    {
+      "id": "PRESUPUESTO-2027",
+      "topic": "Налоги",
+      "level": "Федеральный (законопроект)",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: Бюджет 2027: 10.12 комиссия Сената подписала заключение; пленум ожидается 17.12",
+      "summary_ru": "Новое событие по СМИ: dictamen комиссии бюджета Сената 10.12.2026; обсуждение в пленуме намечено на 17.12 (по одному из источников, формально ещё не созвано). Текст изменён, поэтому вернётся в Палату депутатов. Изменений ставок Ganancias, IVA, Bienes Personales в обзорах не названо. Есть расхождение в СМИ о лимите финансирования ARCA.",
+      "secondary_urls": [
+        "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/",
+        "https://blogdelcontador.com.ar/presupuesto-2027-senado-dictamen-universidades-9-3-billones/"
+      ],
+      "category": "tax",
+      "level_code": "federal"
+    },
+    {
+      "id": "BILL-LGS",
+      "topic": "Корпоративное право",
+      "level": "Федеральный (законопроект)",
+      "title_ru": "Законопроект новой Ley General de Sociedades (PE-193/26): стадия на этой неделе не проверена",
+      "summary_ru": "Страница дела в Senado не открылась; поиск новых событий не показал. Последняя известная стадия: комиссия Legislación General, информационные заседания в августе 2026, dictamen нет. Это не подтверждает отсутствие изменений.",
+      "source_url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL",
+      "category": "corporate",
+      "level_code": "federal",
+      "published_iso": "2026-06-01"
+    },
+    {
+      "id": "BO-INDEX-0711",
+      "topic": "Общее",
+      "level": "Федеральный",
+      "title_ru": "Оглавления Boletín Oficial за 07–12.12.2026 не просмотрены",
+      "summary_ru": "Оглавления не открылись (запрос разрешения на доступ остался без ответа). Акты найдены поиском и по обзорам и открывались по отдельности, поэтому возможны пропуски, особенно по BCRA, Trabajo, SRT, UIF и CNV.",
+      "source_url": "https://www.boletinoficial.gob.ar/",
+      "category": "other",
+      "level_code": "federal"
+    },
+    {
+      "id": "SALTA-GENERAL",
+      "topic": "Провинция Сальта",
+      "level": "Провинциальный",
+      "title_ru": "Сальта: новых актов DGR и регистрационного органа за 07–13.12 не найдено (официальные сайты не проверены)",
+      "summary_ru": "Сайты DGR Salta, Dirección de Personas Jurídicas и провинциальный Boletín Oficial за период напрямую не проверены. Отсутствие изменений не подтверждено.",
+      "category": "other",
+      "level_code": "provincial"
+    },
+    {
+      "id": "ARCA-SIRE-IVA",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: ARCA, режимы удержания/перцепции IVA в SIRE (с 01.12.2026)",
+      "summary_ru": "Без изменений с прошлых отчётов: номер резолюции не установлен.",
+      "category": "tax",
+      "level_code": "federal",
+      "effective_iso": "2026-12-01"
+    }
+  ],
+  "deadlines": [
+    {
+      "date_iso": "2026-12-23",
+      "title_ru": "ARCA: IVA за ноябрь 2026 (CUIT на 8 и 9) и другие обязательства, перенесённые с 24 и 29.12 (RG 5934/2026)",
+      "category": "tax",
+      "level_code": "federal",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211"
+    }
+  ],
+  "resolutions": [],
+  "sources_checked": [
+    "Boletín Oficial — отдельные акты: RG ARCA 5934/2026, Decreto 1446/2026, Decreto 1488/2026, Res. MECON 2125/2026, SRT Disp. 2/2026",
+    "argentina.gob.ar (AAIP Res. 188/2026)",
+    "Поиск по BCRA, ARCA, UIF, CNV, Trabajo/SRT, Congreso, Сальте",
+    "Вторичные: KPMG, Contadores en Red, CPCE Formosa, Parlamentario, Blog del Contador, Perfil и др."
+  ],
+  "sources_unavailable": [
+    "Boletín Oficial — главная страница и оглавления 07–12.12.2026; акты 351495 и 351639",
+    "senado.gob.ar (дело PE-193/26, новости)",
+    "bcra.gob.ar",
+    "hcdn.gob.ar — не проверялся",
+    "Официальные сайты DGR Salta, Dirección de Personas Jurídicas и Boletín Oficial Сальты — не проверены",
+    "Secretaría de Trabajo, SRT, UIF, CNV — официальные разделы не проверялись"
+  ],
+  "notes": "Исключены: RG Conjunta ARCA-IGJ 5935/2026 (регистрация и CUIT только для лиц под юрисдикцией IGJ; для Сальты неприменима по кругу лиц IGJ); SRT Disp. 10/2026 и 2/2026 (ART и медицинские комиссии); RG CNV 1181 и 1182/2026 (регулируемый рынок); Decreto 1488/2026 (Metrogas); Res. MECON 2125/2026; Res. 510/2026 (производители капитальных товаров). AAIP Res. 188/2026 (типовые оговорки для трансграничной передачи персональных данных, опубликована 25.11.2026) вышла до начала мониторинга и в находки не включена. Отчёт описывает подтверждённые факты и не является юридическим заключением."
+}

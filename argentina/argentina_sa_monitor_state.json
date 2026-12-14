@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-13",
   "last_period": {
-    "start": "2026-12-03",
-    "end": "2026-12-09"
+    "start": "2026-12-07",
+    "end": "2026-12-13"
   },
   "acts": [
     {
@@ -81,22 +81,66 @@
       "status": "действует с 01.12.2026; первый период — декабрь 2026",
       "last_mentioned": "2026-12-09",
       "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/349294/20261020"
+    },
+    {
+      "id": "ARCA-RG-5934-2026",
+      "type": "Resolución General ARCA",
+      "number": "5934/2026",
+      "title": "Перенос сроков 24 и 29.12 на 23.12.2026",
+      "date": "2026-12-11",
+      "topic": "Налоги",
+      "status": "действует с 11.12.2026",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211"
+    },
+    {
+      "id": "LEY-27833",
+      "type": "Ley",
+      "number": "27.833 (Decreto 1446/2026)",
+      "title": "Реформа Carta Orgánica BCRA",
+      "date": "2026-12-09",
+      "topic": "Валютное регулирование",
+      "status": "промульгирован; вступление в силу не проверено",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351466/20261209"
+    },
+    {
+      "id": "GANANCIAS-ESCALA-2027",
+      "type": "не установлен",
+      "number": "—",
+      "title": "Шкала Ganancias для компаний с 01.01.2027",
+      "date": "2026-12-04",
+      "topic": "Налоги",
+      "status": "ручная проверка: первоисточник не найден",
+      "last_mentioned": "2026-12-13",
+      "url": "https://www.losandes.com.ar/economia/arca-publico-nuevos-valores-y-escalas-bienes-personales-y-ganancias-empresas-cuales-son-los-monto-n6016731"
+    },
+    {
+      "id": "SALTA-DGR-RG-12-2026",
+      "type": "Resolución General DGR Salta",
+      "number": "12/2026",
+      "title": "Feria administrativa 1–31.01.2027",
+      "date": "2026-12-03",
+      "topic": "Провинция Сальта",
+      "status": "ручная проверка: первоисточник не найден",
+      "last_mentioned": "2026-12-13",
+      "url": "https://kpmg.com/ar/es/tendencias/novedades-tax/2026/12/novedades-de-impuestos-y-legales0.html"
     }
   ],
   "bills": [
     {
       "id": "BILL-LGS",
       "title": "Nueva Ley General de Sociedades (derogación Ley 19.550)",
-      "stage": "комиссия (Legislación General, Senado): информационные заседания авг. 2026; dictamen нет",
+      "stage": "комиссия (Legislación General, Senado): информационные заседания авг. 2026; dictamen нет; 13.12.2026 страница не открылась, новых событий поиском не найдено",
       "last_checked": "2026-12-09",
       "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL"
     },
     {
       "id": "BILL-PRESUPUESTO-2027",
       "title": "Presupuesto 2027",
-      "stage": "одобрен Diputados 27.11.2026; в Senado",
-      "last_checked": "2026-12-09",
-      "url": "https://radiotucuman.com.ar/nota/47174/super-jueves-en-el-congreso-el-senado-suspendio-las-paso-y-diputados-dio-media-sancion-al-presupuesto-2027-con-cambios-en-universidades"
+      "stage": "одобрен Diputados 27.11.2026; комиссия Senado: dictamen 10.12.2026; пленум ожидается 17.12 (по СМИ), затем возврат в Diputados",
+      "last_checked": "2026-12-13",
+      "url": "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/"
     }
   ]
 }
