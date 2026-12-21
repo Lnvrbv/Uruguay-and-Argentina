@@ -1,0 +1,44 @@
+{
+ "run_date": "2026-12-20",
+ "period": {
+  "start": "2026-12-14",
+  "end": "2026-12-20"
+ },
+ "no_changes": true,
+ "counts": {
+  "high": 0,
+  "medium": 0,
+  "low": 0
+ },
+ "findings": [],
+ "updates": [],
+ "manual_check": [
+  {
+   "id": "UY-COVERAGE-2026-12-20",
+   "category": "other",
+   "level_code": "national",
+   "title_ru": "Проверка за 14–20.12.2026 не завершена: прямой доступ к первоисточникам был отклонён",
+   "summary_ru": "Запросы к выпускам Diario Oficial за 14–19.12.2026 (impo.com.uy), страницам DGI, MEF и BPS завершились отказом в разрешении на доступ. Поиск в сети не выявил актов, опубликованных в этот период и подтверждённых официальным источником. Это не означает отсутствия изменений. ⚠ Первоисточник не найден — требуется ручная проверка Diario Oficial за период.",
+   "source_url": "https://www.impo.com.uy/diariooficial/",
+   "secondary_urls": []
+  }
+ ],
+ "deadlines": [],
+ "resolutions": [],
+ "sources_checked": [
+  "Веб-поиск по теме DGI/IRAE/IRNR, BCU/BPS/MTSS, Diario Oficial, законопроект о конкурентоспособности (результатов за период нет)"
+ ],
+ "sources_unavailable": [
+  "IMPO / Diario Oficial 14–19.12.2026 (отказ в доступе)",
+  "DGI",
+  "MEF",
+  "BPS",
+  "Parlamento",
+  "MTSS",
+  "BCU",
+  "AIN",
+  "URCDP",
+  "Intendencia de Montevideo"
+ ],
+ "notes": "Отчёт описывает подтверждённые факты и не является юридическим заключением. Ранее сообщённые акты (Ley 20.557, 20.558, Decreto 302/026, Resolución DGI 2716/2026, законопроект 166264) по поиску новых событий не показали; статус не проверялся по первоисточникам."
+}
