@@ -1,0 +1,102 @@
+{
+ "run_date": "2026-12-20",
+ "period": {
+  "start": "2026-12-14",
+  "end": "2026-12-20"
+ },
+ "counts": {
+  "high": 0,
+  "medium": 0,
+  "low": 0
+ },
+ "no_changes": true,
+ "findings": [],
+ "updates": [
+  {
+   "id": "UPD-BILL-PRESUPUESTO-2027",
+   "importance": "low",
+   "topic": "Налоги / бюджет",
+   "level": "Федеральный",
+   "title_ru": "Presupuesto 2027: Сенат одобрил 17.12.2026 с изменениями, проект возвращается в Diputados (по СМИ; официальный источник не открылся)",
+   "title_es": "Presupuesto 2027: el Senado lo aprobó el 17/12/2026 con cambios y vuelve a Diputados",
+   "act_ru": "Законопроект «Presupuesto 2027»",
+   "act_es": "Proyecto de ley de Presupuesto General 2027",
+   "published": "17.12.2026 (сессия Сената, по СМИ)",
+   "effective": "не наступило — закон не принят окончательно",
+   "status_ru": "Одобрен Сенатом (44 за, 27 против, 1 воздержался — по Parlamentario и C5N); возврат в Diputados, итоговое голосование ожидается во вторник 22.12.2026 (по СМИ)",
+   "summary_ru": "Сенат одобрил бюджет 2027 с изменениями к версии Diputados (университеты, ENARD, восстановлен лимит 1,9% сбора на функционирование ARCA). Изменений налоговых, валютных, корпоративных или трудовых норм в самом бюджете источники не называют. Параллельно одобрен «Súper RIGI» (42–28), возвращается в Diputados; по выступлению Monteverde (C5N): 7% на дивиденды и ремитенции, снижение до 3,5% через 4 года — только для участников режима, проекты от USD 1 млрд.",
+   "summary_es": "El Senado aprobó el Presupuesto 2027 con modificaciones y vuelve a Diputados; también aprobó el Súper RIGI y, en general, la Ley Hojarasca.",
+   "quote_es": "El Senado de la Nación aprobó este jueves el proyecto de ley de Presupuesto 2027",
+   "details_ru": "Было: стадия «комиссия Senado, dictamen 10.12». Стало: одобрен второй палатой с изменениями, нужна повторная ратификация Diputados. Текст Súper RIGI в окончательной редакции не проверен. Ley Hojarasca одобрен Сенатом в целом (40–27–1), отменяет более 60 устаревших законов; перечень и влияние на корпоративное право не проверены.",
+   "affects_ru": "Для обычной S.A. прямых новых обязанностей не выявлено; Súper RIGI применим только к участникам режима (при выполнении условий).",
+   "penalties_ru": "Не применимо (законопроект).",
+   "actions_ru": "Следить за голосованием в Diputados (22.12.2026) и публикацией закона в Boletín Oficial. ⚠ Первоисточник не найден — требуется ручная проверка: senado.gob.ar не открылся, факты по СМИ.",
+   "source_url": "https://www.parlamentario.com/2026/12/17/senado-se-aprobo-el-presupuesto-2027-que-regresara-con-cambios-a-diputados/",
+   "secondary_urls": [
+    "https://www.c5n.com/politica/senado-debate-presupuesto-2027-17-diciembre-2026"
+   ],
+   "category": "tax",
+   "level_code": "federal",
+   "published_iso": "2026-12-17"
+  }
+ ],
+ "manual_check": [
+  {
+   "id": "SALTA-DGR-RG-13-2026",
+   "topic": "Провинция Сальта",
+   "level": "Провинциальный",
+   "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: Сальта, RG DGR 13/2026 — назначение агентов удержания/перцепции IIBB с 01.01.2027",
+   "title_es": "Salta – Resolución General DGR 13/2026: designación de agentes de retención y percepción (Actividades Económicas)",
+   "summary_ru": "По блогу Blog del Contador (15.12.2026): RG 13/2026, Boletín Oficial Сальты 14.12.2026, применяется с 01.01.2027. Dirección General de Rentas назначает агентов удержания/перцепции de oficio с индивидуальным уведомлением; общий минимум удержания повышается с 1280 до 4200 UT; перцепция 5% для производителей/импортёров при прямой продаже с доставкой в Сальте. Обычная S.A. агентом автоматически не становится. Официальный текст не найден.",
+   "secondary_urls": [
+    "https://blogdelcontador.com.ar/salta-agentes-retencion-percepcion-ingresos-brutos-2027/"
+   ],
+   "category": "tax",
+   "level_code": "provincial",
+   "published_iso": "2026-12-14",
+   "effective_iso": "2027-01-01"
+  },
+  {
+   "id": "SUPER-RIGI-DIVIDENDOS",
+   "topic": "Валюта/налоги",
+   "level": "Федеральный",
+   "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: «Súper RIGI» — ставка 7% на дивиденды и ремитенции (3,5% через 4 года), одобрен Сенатом 17.12.2026",
+   "title_es": "Súper RIGI – tasa del 7% para dividendos y remesas",
+   "summary_ru": "Только по пересказу выступления в C5N; текст закона не проверен, закон не принят окончательно (возврат в Diputados).",
+   "secondary_urls": [
+    "https://www.c5n.com/politica/senado-debate-presupuesto-2027-17-diciembre-2026"
+   ],
+   "category": "fx",
+   "level_code": "federal",
+   "published_iso": "2026-12-17"
+  },
+  {
+   "id": "BO-BCRA-SALTA-UNAVAIL",
+   "topic": "Общее",
+   "level": "Федеральный/Провинциальный",
+   "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка: Boletín Oficial за 14–20.12.2026, сайт BCRA, DGR Salta и Boletín Oficial Сальты не открылись напрямую — акты за период могли быть пропущены",
+   "title_es": "Fuentes oficiales no accesibles en esta corrida",
+   "summary_ru": "Прямой просмотр выпусков Boletín Oficial невозможен (отказ в доступе). По вторичным обзорам KPMG (на 11.12) и PwC (18.12) новых актов в периоде не найдено. BCRA: текст Exterior y Cambios — до A 8512 от 26.11.2026; A 8516 (30.11) и A 8521 (14.12) не касаются валютного режима.",
+   "secondary_urls": [
+    "https://www.bcra.gob.ar/archivos/Pdfs/Texord/t-excbio.pdf"
+   ],
+   "category": "other",
+   "level_code": "federal"
+  }
+ ],
+ "deadlines": [],
+ "resolutions": [],
+ "sources_checked": [
+  "BCRA: текст Exterior y Cambios (A 8512, 26.11.2026), Comunicaciones A 8516 и A 8521 (PDF на bcra.gob.ar)",
+  "Вторичные: KPMG (декабрь 2026), PwC Flash Impositivo #39 (18.12.2026), Parlamentario, C5N, Blog del Contador, CIRA",
+  "Поиск по ARCA RG 5936+, UIF, DGR Salta"
+ ],
+ "sources_unavailable": [
+  "Boletín Oficial (главная и выпуски 14–19.12) — доступ отклонён",
+  "bcra.gob.ar (главная и страницы комуникаций)",
+  "senado.gob.ar, hcdn.gob.ar — не проверялись/не открылись",
+  "rentassalta.gob.ar и Boletín Oficial Сальты — доступ отклонён",
+  "Secretaría de Trabajo, SRT, UIF, CNV — официальные разделы не проверялись напрямую"
+ ],
+ "notes": "Новых подтверждённых первоисточником актов за 14–20.12.2026 не найдено; прямой просмотр Boletín Oficial был невозможен, поэтому полнота не гарантирована. Исключены: BCRA A 8516 и A 8521 (регулирование финансовых организаций, FCI-FAL; не Exterior y Cambios), CNV RG 1182/2026 (до периода, регулируемые субъекты). Новые сроки не добавлялись (23.12 и 30.12 уже в прошлых отчётах). Отчёт описывает факты и не является юридическим заключением."
+}
