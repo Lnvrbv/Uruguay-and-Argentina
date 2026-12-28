@@ -1,0 +1,90 @@
+{
+  "run_date": "2026-12-27",
+  "period": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "no_changes": true,
+  "counts": {
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "updates": [],
+  "manual_check": [
+    {
+      "id": "UY-MC-2026-12-27-COMPET",
+      "category": "other",
+      "level_code": "national",
+      "topic": "Корпоративное право / прочее",
+      "level": "Национальный",
+      "title_ru": "Законопроект о конкурентоспособности и снижении стоимости жизни: по СМИ Сенат дал окончательную санкцию",
+      "title_es": "Proyecto de Ley de Competitividad y Reducción del Costo de Vida: según prensa, sanción definitiva del Senado",
+      "act_ru": "Проект закона (asunto 166264)",
+      "act_es": "Proyecto de ley (asunto 166264)",
+      "published": "дата не установлена (медиа за декабрь 2026)",
+      "effective": "не установлено; промульгация и публикация в Diario Oficial не проверены",
+      "status_ru": "⚠ Первоисточник не найден — требуется ручная проверка. СМИ (la diaria, El Observador, Caras y Caretas) сообщают о санкции Сената; страница Parlamento и текст закона не прочитаны.",
+      "summary_ru": "Ранее проект значился возвращённым в Сенат после изменений в Diputados (08.12.2026). Заголовки СМИ сообщают, что Сенат одобрил его окончательно. Содержание, дата, промульгация и влияние на SA не проверены.",
+      "source_url": "https://parlamento.gub.uy/actividad-parlamentaria/leyes-y-proyectos/proyectos-ingresados/173622-ley-de-competitividad-y",
+      "secondary_urls": [
+        "https://ladiaria.com.uy/politica/articulo/2026/12/el-senado-aprobo-definitivamente-el-proyecto-sobre-competitividad-y-reduccion-del-costo-de-vida/",
+        "https://www.elobservador.com.uy/nacional/triunfo-el-viejo-y-querido-lobby-criticas-la-oposicion-los-diputados-y-halagos-oddone-el-senado-sanciono-la-ley-competitividad-n6067278"
+      ]
+    },
+    {
+      "id": "UY-MC-2026-12-27-SMN2027",
+      "category": "labor",
+      "level_code": "national",
+      "topic": "Труд",
+      "level": "Национальный",
+      "title_ru": "Salario mínimo nacional 2027: по СМИ рост на 7% в два этапа",
+      "title_es": "Salario mínimo nacional 2027: aumento de 7% en dos etapas (según prensa)",
+      "act_ru": "Решение/декрет не установлен",
+      "act_es": "Decreto no identificado",
+      "published": "дата не установлена",
+      "effective": "не установлено (по СМИ — этапы в течение 2027)",
+      "status_ru": "⚠ Первоисточник не найден — требуется ручная проверка. Декрет/страница MTSS не прочитаны.",
+      "summary_ru": "Montevideo Portal и Bloomberg сообщают о повышении минимальной зарплаты на 7% в два этапа в 2027 году. Размеры и даты не проверены.",
+      "source_url": "https://www.gub.uy/ministerio-trabajo-seguridad-social/politicas-y-gestion/decreto-salarios-minimos-0",
+      "secondary_urls": [
+        "https://www.montevideo.com.uy/Noticias/El-salario-minimo-subira-un-7-en-dos-etapas-durante-2027-a-cuanto-llegara-uc985854",
+        "https://news.bgov.com/payroll/uruguay-to-raise-minimum-wage-by-7-in-2027"
+      ]
+    },
+    {
+      "id": "UY-COVERAGE-2026-12-27",
+      "category": "other",
+      "level_code": "national",
+      "topic": "Покрытие",
+      "level": "Национальный",
+      "title_ru": "Прямая проверка первоисточников за 21–27.12.2026 не удалась",
+      "title_es": "Verificación directa de fuentes primarias no realizada",
+      "status_ru": "⚠ Первоисточник не найден — требуется ручная проверка. Чтение страниц IMPO/Diario Oficial, DGI, BCU, BPS, MTSS, MEF, AIN, Intendencia было отклонено (PROVENANCE_REQUIRED: запрос разрешения остался без ответа). Выпуски Diario Oficial за период не просмотрены.",
+      "summary_ru": "Подтверждённых официальным источником изменений за период нет, но это не означает их отсутствия. Результаты поиска: Decreto 298/026 (IVA, финалы CONMEBOL — узкоотраслевой, исключён), материал Fernández Secco о новом объёме IRNR от 18.12.2026 (вторичный, вне периода).",
+      "source_url": "https://www.impo.com.uy/diariooficial/",
+      "secondary_urls": [
+        "https://fernandezsecco.com/2026/12/18/nuevo-alcance-del-irnr-desde-2026/"
+      ]
+    }
+  ],
+  "deadlines": [],
+  "resolutions": [],
+  "sources_checked": [
+    "Веб-поиск (вторичные результаты, заголовки)"
+  ],
+  "sources_unavailable": [
+    "IMPO / Diario Oficial 21–27.12.2026",
+    "Parlamento (страница прочитана не была)",
+    "DGI",
+    "BCU",
+    "BPS",
+    "MTSS",
+    "MEF",
+    "AIN",
+    "URCDP",
+    "Intendencia de Montevideo"
+  ],
+  "notes": "Прямое чтение веб-страниц было недоступно (PROVENANCE_REQUIRED). Отчёт описывает только то, что удалось установить; не является юридическим заключением."
+}

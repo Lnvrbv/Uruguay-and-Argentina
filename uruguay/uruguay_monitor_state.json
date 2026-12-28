@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-20",
+  "last_run": "2026-12-27",
   "last_period": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
   "acts": [
     {
@@ -113,10 +113,10 @@
       "title": "Competitividad y Reducción del Costo de Vida",
       "date": "2026-06-18",
       "topic": "Корпоративное право / прочее",
-      "status": "Diputados одобрили с изменениями 08.12.2026 (по СМИ); возвращается в Сенат",
+      "status": "Diputados одобрили с изменениями 08.12.2026 (по СМИ); возвращается в Сенат | 27.12: по СМИ Сенат санкционировал окончательно; первоисточник не проверен",
       "stage": "одобрен одной палатой; изменён второй палатой, возвращается в первую",
-      "last_checked": "2026-12-13",
-      "last_mentioned": "2026-12-13",
+      "last_checked": "2026-12-27",
+      "last_mentioned": "2026-12-27",
       "url": "https://www.gub.uy/presidencia/politicas-y-gestion/proyecto-ley-competitividad-reduccion-del-costo-vida"
     }
   ]
