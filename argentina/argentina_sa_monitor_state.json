@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-20",
+  "last_run": "2026-12-27",
   "last_period": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-21",
+    "end": "2026-12-27"
   },
   "acts": [
     {
@@ -130,27 +130,38 @@
       "id": "SALTA-DGR-RG-13-2026",
       "type": "Resolución General DGR Salta",
       "number": "13/2026",
-      "title": "Назначение агентов удержания/перцепции IIBB с 01.01.2027",
+      "title": "Назначение агентов удержания/перцепции IIBB с 01.01.2027; также RG 14/2026 (перцепция при импорте 3,1%)",
       "date": "2026-12-14",
       "topic": "Провинция Сальта",
       "status": "ручная проверка: первоисточник не найден",
-      "last_mentioned": "2026-12-20",
-      "url": "https://blogdelcontador.com.ar/salta-agentes-retencion-percepcion-ingresos-brutos-2027/"
+      "last_mentioned": "2026-12-27",
+      "url": "https://www.gentedesalta.com/economia/rentas-salta-cambiara-reglas-recaudacion-habra-nuevos-agentes-bajas-modificaciones-impuestos-n14992"
+    },
+    {
+      "id": "ARCA-RG-5908-2026",
+      "type": "Resolución General ARCA",
+      "number": "5908/2026",
+      "title": "Веб-сервис Ganancias Personas Jurídicas; обязателен с 01.03.2027",
+      "date": "2026-10-05",
+      "topic": "Налоги",
+      "status": "действует; факультативно до 28.02.2027",
+      "last_mentioned": "2026-12-27",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348496/20261005"
     }
   ],
   "bills": [
     {
       "id": "BILL-LGS",
       "title": "Nueva Ley General de Sociedades (derogación Ley 19.550)",
-      "stage": "комиссия (Legislación General, Senado): информационные заседания авг. 2026; dictamen нет; 13.12.2026 страница не открылась, новых событий поиском не найдено; 20.12.2026: упоминаний в СМИ о движении нет, senado.gob.ar не открылся",
-      "last_checked": "2026-12-20",
+      "stage": "комиссия (Legislación General, Senado): информационные заседания авг. 2026; dictamen нет; 13.12.2026 страница не открылась, новых событий поиском не найдено; 20.12.2026: упоминаний в СМИ о движении нет, senado.gob.ar не открылся; 27.12.2026: движения не найдено",
+      "last_checked": "2026-12-27",
       "url": "https://www.senado.gob.ar/parlamentario/comisiones/verExp/193.26/PE/PL"
     },
     {
       "id": "BILL-PRESUPUESTO-2027",
       "title": "Presupuesto 2027",
-      "stage": "одобрен Diputados 27.11; одобрен Senado с изменениями 17.12.2026 (44–27–1, по СМИ); возврат в Diputados, голосование ожидается 22.12.2026",
-      "last_checked": "2026-12-20",
+      "stage": "санкционирован окончательно Diputados 22.12.2026 (144–6–85, по СМИ); промульгация не найдена",
+      "last_checked": "2026-12-27",
       "url": "https://www.parlamentario.com/2026/12/10/con-la-modificacion-de-las-partidas-universitarias-el-senado-firmo-el-dictamen-del-presupuesto-2027/"
     }
   ]

@@ -1,0 +1,109 @@
+{
+  "run_date": "2026-12-27",
+  "period": {
+    "start": "2026-12-21",
+    "end": "2026-12-27"
+  },
+  "counts": {
+    "high": 0,
+    "medium": 1,
+    "low": 0
+  },
+  "findings": [
+    {
+      "id": "ARCA-RG-5908-2026",
+      "importance": "medium",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "Новый веб-сервис «Ganancias Personas Jurídicas» для деклараций по Ganancias компаний; обязателен с 01.03.2027",
+      "title_es": "Servicio web «Ganancias Personas Jurídicas» para la declaración jurada del impuesto a las ganancias de sociedades",
+      "act_ru": "Resolución General ARCA 5908/2026",
+      "act_es": "Resolución General 5908/2026 (ARCA)",
+      "published": "05.10.2026 (Boletín Oficial; подписана 01.10.2026)",
+      "effective": "05.10.2026; сервис доступен с 19.10.2026; обязателен с 01.03.2027",
+      "status_ru": "действует; факультативный этап до 28.02.2027, обязательный — с 01.03.2027. Акт опубликован до периода мониторинга, ранее в отчётах не упоминался",
+      "summary_ru": "ARCA вводит веб-сервис для подготовки и подачи деклараций по Ganancias обществами и иными лицами, ведущими коммерческий баланс (RG 4626). Он постепенно заменяет действующую программу. Доступ — Clave Fiscal уровня 2+.",
+      "summary_es": "ARCA implementa el servicio web «Ganancias Personas Jurídicas» para la presentación de la declaración jurada de sujetos comprendidos en la RG 4626.",
+      "quote_es": "Etapa obligatoria: a partir del 1 de marzo de 2027, inclusive, deberá utilizarse obligatoriamente el citado servicio.",
+      "details_ru": "Было: декларация готовится в программе (aplicativo) по RG 4626. Стало: для налоговых периодов с закрытием с июня 2026 включительно — веб-сервис; 19.10.2026–28.02.2027 допускается любой из двух способов, с 01.03.2027 только веб-сервис. Закрытия до июня 2026 — по прежней программе. Rectificativas подаются тем же способом, что и оригинал (ст. 3). Материальные правила расчёта налога не меняются (по сообщению СМИ).",
+      "affects_ru": "Применимо к S.A. как лицу, ведущему коммерческий баланс (федеральный уровень, не зависит от провинции регистрации и состава акционеров).",
+      "penalties_ru": "В акте прямые санкции не указаны; действуют общие положения о несоблюдении формальных обязанностей.",
+      "actions_ru": "Ознакомиться с текстом акта и микросайтом ARCA «Ganancias y Bienes Personales»; убедиться, что у ответственных лиц есть Clave Fiscal нужного уровня.",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348496/20261005",
+      "secondary_urls": [
+        "https://economis.com.ar/arca-cambia-el-sistema-para-presentar-ganancias-de-sociedades/",
+        "https://www.lagaceta.com.ar/nota/1156799/economia/arca-cambia-sistema-para-presentar-ganancias-desde-cuando-sera-obligatorio-nuevo-tramite.html"
+      ],
+      "category": "tax",
+      "level_code": "federal",
+      "published_iso": "2026-10-05",
+      "effective_iso": "2026-10-05",
+      "deadline_iso": "2027-03-01"
+    }
+  ],
+  "updates": [
+    {
+      "id": "BILL-PRESUPUESTO-2027-UPD",
+      "importance": "low",
+      "topic": "Налоги",
+      "level": "Федеральный",
+      "title_ru": "Бюджет 2027 окончательно санкционирован Палатой депутатов 22.12.2026",
+      "title_es": "Presupuesto 2027: sanción definitiva en Diputados",
+      "act_ru": "Законопроект «Presupuesto 2027»",
+      "act_es": "Proyecto de ley de Presupuesto 2027",
+      "published": "22.12.2026 (СМИ)",
+      "effective": "не определено (промульгация/публикация не подтверждены)",
+      "status_ru": "санкционирован Конгрессом (144–6, 85 воздержались, по СМИ); промульгация и номер закона не найдены",
+      "summary_ru": "Депутаты приняли бюджет с изменениями Сената. По СМИ, статей о Ganancias, Bienes Personales или валютном режиме для компаний не отмечено; макропрогноз: курс на конец 2027 ARS 1 847, инфляция 18%.",
+      "summary_es": "Diputados sancionó definitivamente el Presupuesto 2027.",
+      "quote_es": "",
+      "details_ru": "Стадия: одобрен Diputados 27.11 → Senado с изменениями 17.12 → окончательно Diputados 22.12. Следующая стадия — промульгирование и публикация в Boletín Oficial. Первоисточник (hcdn.gob.ar/Boletín Oficial) не проверен.",
+      "affects_ru": "Прямых обязанностей для S.A. по найденным данным не выявлено; общий макроэкономический закон.",
+      "penalties_ru": "—",
+      "actions_ru": "Дождаться публикации закона в Boletín Oficial и проверить текст на налоговые положения.",
+      "source_url": "https://www.parlamentario.com/2026/12/22/la-camara-de-diputados-sanciono-definitivamente-el-presupuesto-2027/",
+      "secondary_urls": [],
+      "category": "other",
+      "level_code": "federal",
+      "published_iso": "2026-12-22"
+    }
+  ],
+  "manual_check": [
+    {
+      "id": "SALTA-DGR-RG-13-2026",
+      "topic": "Провинция Сальта",
+      "level": "Провинциальный",
+      "title_ru": "⚠ Первоисточник не найден — требуется ручная проверка. DGR Salta RG 13/2026 и 14/2026 (IAE/Ingresos Brutos), по сообщению Gente de Salta от 14.12.2026, с 01.01.2027",
+      "summary_ru": "По СМИ: RG 13/2026 — назначение агентов удержания/перцепции de oficio, повышение минимума для удержаний с 1 280 до 4 200 UT, зачистка padrones, перцепция 5% при прямых продажах; RG 14/2026 — перцепция при импорте 3,1% (31‰) через SIRPEI. Тексты в Boletín Oficial de Salta не проверены.",
+      "secondary_urls": [
+        "https://www.gentedesalta.com/economia/rentas-salta-cambiara-reglas-recaudacion-habra-nuevos-agentes-bajas-modificaciones-impuestos-n14992"
+      ],
+      "category": "tax",
+      "level_code": "provincial"
+    }
+  ],
+  "deadlines": [
+    {
+      "date_iso": "2027-03-01",
+      "title_ru": "ARCA: обязательное использование веб-сервиса «Ganancias Personas Jurídicas» (RG 5908/2026)",
+      "category": "tax",
+      "level_code": "federal",
+      "source_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/348496/20261005"
+    }
+  ],
+  "resolutions": [],
+  "sources_checked": [
+    "Boletín Oficial: RG 5908/2026 и RGC 5939/2026 (страницы открылись)",
+    "Parlamentario (Presupuesto 2027)",
+    "Gente de Salta, Voces Críticas (Rentas Salta)",
+    "Поиск: ARCA, BCRA (Exterior y Cambios, текст до A 8512), Senado (LGS)"
+  ],
+  "sources_unavailable": [
+    "Boletín Oficial: ежедневные выпуски 21–27.12 не просмотрены системно",
+    "bcra.gob.ar: новые Comunicaciones 'A' не открывались",
+    "senado.gob.ar, hcdn.gob.ar",
+    "rentassalta.gob.ar и Boletín Oficial Сальты",
+    "Secretaría de Trabajo, SRT, UIF, CNV"
+  ],
+  "notes": "Исключена RGC ARCA–Córdoba 5939/2026 (ассоциации и фонды Кордобы). По законопроекту о LGS (Senado) движения не найдено. Нового по BCRA для нерезидентов не найдено, но прямая проверка не была возможна — полнота не гарантирована. Отчёт описывает факты, не юридическое заключение."
+}
